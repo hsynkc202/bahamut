@@ -1,0 +1,405 @@
+﻿{
+  "@@locale": "ja",
+  "appTitle": "Bahamut",
+  "tagline": "スマートソリューション",
+
+  "registerAppBarTitle": "登録",
+  "registerTitle": "アカウント作成",
+  "registerSubtitle": "Bahamutに参加して質問を解決しましょう",
+
+  "fullNameLabel": "氏名",
+  "fullNameHint": "お名前と姓",
+  "emailLabel": "メールアドレス",
+  "emailHint": "example@domain.com",
+  "phoneLabel": "電話番号",
+  "phoneHint": "5XX XXX XX XX",
+  "passwordLabel": "パスワード",
+  "passwordHint": "パスワードを入力",
+  "confirmPasswordLabel": "パスワード確認",
+  "confirmPasswordHint": "パスワードを再入力",
+
+  "registerButton": "登録",
+  "or": "または",
+
+  "loginTitle": "ようこそ",
+  "loginSubtitle": "Bahamutにサインイン",
+  "loginAppBarTitle": "サインイン",
+  "notRegistered": "登録されていませんか？",
+  "registerLink": "登録",
+  "alreadyRegistered": "既に登録済みですか？",
+  "loginWithEmail": "メールでサインイン",
+  "loginWithPhone": "電話でサインイン",
+  "phoneLoginTitle": "電話でサインイン",
+  "phoneLoginSubtitle": "電話に送信されたコードを入力",
+  "sendCode": "コードを送信",
+  "phoneVerificationTitle": "電話認証",
+  "phoneVerificationMessage": "{phoneNumber}に送信された認証コードを入力:",
+  "@phoneVerificationMessage": {
+    "placeholders": {
+      "phoneNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "newCodeSent": "新しいコードを送信しました",
+  "resendCode": "コードを再送信",
+  "sendingCode": "送信中...",
+  "verify": "確認",
+  "otpError": "認証コードが正しくありません",
+  "otpExpired": "認証コードの有効期限が切れました。新しいコードをリクエストしてください。",
+  "otpInvalid": "無効な認証コード",
+  "enter6DigitCode": "6桁のコードを入力してください",
+
+  "emailLoginTitle": "メールでサインイン",
+  "emailOnlyLabel": "メール",
+  "cancel": "キャンセル",
+  "signIn": "サインイン",
+
+  "searchCountry": "国を検索...",
+
+  "snackRegisterStarting": "登録を開始しています...",
+  "snackPhone": "電話",
+  "snackSigningIn": "サインイン中...",
+  "snackEmail": "メール",
+
+  "validationFullNameRequired": "氏名は必須です",
+  "validationEmailRequired": "メールアドレスは必須です",
+  "validationEmailInvalid": "有効なメールアドレスを入力してください",
+  "validationPhoneRequired": "電話番号は必須です",
+  "validationPasswordRequired": "パスワードは必須です",
+  "validationPasswordMin": "パスワードは6文字以上である必要があります",
+  "validationConfirmPasswordRequired": "パスワードを確認してください",
+  "validationPasswordMismatch": "パスワードが一致しません",
+
+  "dashboardTitle": "ダッシュボード",
+  "welcomeBack": "おかえりなさい",
+  "dailyQuota": "1日の使用クォータ",
+  "quotaRemaining": "残り",
+  "quotaUsed": "使用済み",
+  "proMember": "プロメンバー",
+  "freeMember": "無料メンバー",
+  "upgradeToPro": "プロにアップグレード",
+  "askQuestion": "質問する",
+  "myQuestions": "私の質問",
+  "reportError": "エラーを報告",
+  "support": "サポート",
+  "settings": "設定",
+  "logout": "ログアウト",
+  "logoutConfirm": "ログアウトしてもよろしいですか？",
+  "yes": "はい",
+  "no": "いいえ",
+  "loading": "読み込み中...",
+  "errorLoadingData": "データの読み込み中にエラーが発生しました",
+
+  "errorPhoneCheckFailed": "電話番号の確認中にエラーが発生しました。もう一度お試しください。",
+  "errorPhoneNotRegistered": "この電話番号は登録されていません。まず登録してください。",
+  "errorEmailNotRegistered": "このメールアドレスは登録されていません。まず登録してください。",
+  "errorEmailAlreadyRegistered": "このメールアドレスは既に登録されています。サインインしてください。",
+  "errorPhoneAlreadyRegistered": "この電話番号は既に登録されています。サインインしてください。",
+  "errorCodeNotSent": "コードを送信できませんでした: {error}",
+  "@errorCodeNotSent": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorEmailEmpty": "メールアドレスを空にすることはできません",
+  "errorRegistrationIncomplete": "登録は完了しましたが、一部の情報を保存できませんでした: {error}",
+  "@errorRegistrationIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successLogin": "ログイン成功！",
+  "errorPurchaseUnavailable": "購入は現在利用できません",
+  "errorGeneric": "エラー: {error}",
+  "@errorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLogoutFailed": "ログアウト中にエラーが発生しました: {error}",
+  "@errorLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeToProMarket": "プロメンバーシップのマーケットページに移動",
+  "profileEditComingSoon": "プロフィール編集は近日公開",
+  "notificationSettingsComingSoon": "通知設定は近日公開",
+  "securitySettingsComingSoon": "セキュリティ設定は近日公開",
+  "restorePurchases": "購入を復元",
+  "sendCreditToFriend": "友達にクレジットを送る機能は近日公開",
+  "sendCredit": "クレジットを送る",
+  "buy": "購入",
+  "ok": "OK",
+  "congratulations": "おめでとうございます！",
+  "creditsAddedToAccount": "アカウントに{credits}クレジットが追加されました",
+  "@creditsAddedToAccount": {
+    "placeholders": {
+      "credits": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "再試行",
+  "detailedStatsComingSoon": "詳細な使用統計は近日公開",
+  "proMembershipComingSoon": "プロメンバーシップは近日公開",
+  "retentionDetailsComingSoon": "リテンション詳細は近日公開",
+  "productivityDetailsComingSoon": "生産性詳細は近日公開",
+  "opening": "{title}を開いています...",
+  "@opening": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingCredits": "残りのクレジット",
+  "scanQuestionNow": "今すぐ質問をスキャン",
+  "dailyQuestionGoal": "1日2問の目標: {used}/{total}",
+  "@dailyQuestionGoal": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayUsage": "今日の使用状況",
+  "retention": "リテンション",
+  "productivity": "生産性",
+  "dailyGoal": "1日の目標",
+  "clubs": "クラブ",
+  "market": "マーケット",
+  "profile": "プロフィール",
+  "home": "ホーム",
+  "bahamutWorld": "Bahamutワールド",
+  "todayWhichLesson": "今日はどのレッスンに取り組みますか？",
+  "chatGreetingSubtitlePart1": "質問の写真を送信",
+  "chatGreetingSubtitlePart2": "すぐに解決しましょう。",
+  "errorFileNotFound": "選択したファイルが見つかりません",
+  "bahamutMember": "Bahamutメンバー",
+  "proMembershipActive": "プロメンバーシップ有効",
+  "freeMembership": "無料メンバーシップ",
+  "upgrade": "アップグレード",
+  "account": "アカウント",
+  "myPurchases": "私の購入",
+  "accountSettings": "アカウント設定",
+  "editProfileInfo": "プロフィール情報を編集",
+  "notifications": "通知",
+  "security": "セキュリティ",
+  "restorePurchasesDescription": "アプリを削除して再インストールした場合、このボタンを押して購入を復元してください。",
+  "noPurchasesYet": "まだ購入がありません",
+  "creditPackages": "クレジットパッケージ",
+  "sendCreditToFriendTitle": "友達にクレジットを送る",
+  "sendCreditToFriendDescription": "友達にクレジットを送る",
+  "sendCreditToFriendSubtitle": "大切な人にクレジットを贈りましょう",
+  "purchasesRestored": "購入が復元されました",
+  "solveQuestion": "質問を解決",
+  "chatGreeting": "こんにちは！👋",
+  "chatGreetingSubtitle": "質問の写真を送信してください、\n解決方法を説明します",
+  "receivingQuestion": "質問を受信しています...",
+  "solvingQuestion": "質問を解決しています...",
+  "errorFileNotFound": "選択したファイルが見つかりません",
+  "errorPhotoSelectionFailed": "写真の選択中にエラーが発生しました: {error}",
+  "@errorPhotoSelectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "photoInputPlaceholder": "上のボタンを使用して写真を送信",
+  "selectFromGallery": "ギャラリーから選択",
+  "takePhoto": "写真を撮る",
+  "errorConnectionFailed": "接続エラー。インターネット接続を確認してください。",
+  "errorTimeout": "タイムアウト。もう一度お試しください。",
+  "errorFunctionNotFound": "関数が見つかりません。後でもう一度お試しください。",
+  "errorSolvingQuestion": "質問の解決中にエラーが発生しました",
+  "photoSelected": "写真が選択されました",
+  "pressSendToSend": "送信ボタンを押して送信",
+  "cropPhoto": "写真をトリミング",
+  "errorReportSuccess": "エラーレポートを送信しました。ありがとうございます！",
+  "errorReportFailed": "エラーレポートの送信に失敗しました",
+  "aiWarningMessage": "Bahamutは間違いを犯す可能性があります。回答を確認してください。",
+  "giftNote": "このパッケージは贈り物専用です。購入者は使用できません。",
+  "giftNoteShort": "贈り物のみ",
+  "language": "言語",
+  "theme": "テーマ",
+  "accountInfo": "アカウント情報",
+  "accountInfoSubtitle": "電話番号とメールアドレスを確認",
+  "privacy": "プライバシー",
+  "termsOfService": "利用規約",
+  "faq": "よくある質問",
+  "changeName": "名前を変更",
+  "newName": "新しい名前",
+  "save": "保存",
+  "selectLanguage": "言語を選択",
+  "accountInformation": "アカウント情報",
+  "email": "メール",
+  "phone": "電話",
+  "notSpecified": "指定なし",
+  "verifyEmail": "メールを確認",
+  "close": "閉じる",
+  "privacyPolicy": "プライバシーポリシー",
+  "privacyPolicyText": "Bahamutはあなたのプライバシーを大切にします。送信する画像は質問を解決するためだけに処理され、第三者と共有されることはありません。すべてのデータは安全に保存されます。",
+  "privacyPolicyComingSoon": "詳細なプライバシーポリシーは近日追加されます。",
+  "termsOfServiceText": "Bahamutを使用することで、これらの規約に同意したことになります。このアプリケーションは教育目的で、学業を支援するために設計されています。",
+  "termsOfServiceComingSoon": "詳細な利用規約は近日追加されます。",
+  "themeSettingsComingSoon": "テーマ設定は近日追加されます",
+  "emailVerificationComingSoon": "メール確認機能は近日追加されます",
+  "welcomeGreeting": "ようこそ、",
+  "premium": "プレミアム",
+  "seeAll": "すべて表示",
+  "gift": "贈り物",
+  "giftNow": "今すぐ贈る",
+  "giftDescription": "教育を共有し、成功を祝いましょう！",
+  "giftSubtitle": "すぐに贈り物を送って、友達が困っている質問を解決できるようにしましょう。",
+  "recentActivities": "最近の活動",
+  "noActivitiesYet": "まだ活動がありません",
+  "dailyProgress": "1日の進捗",
+  "today": "今日",
+  "goal": "目標",
+  "solved": "解決済み",
+  "remaining": "残り",
+  "questions": "質問",
+  "personal": "個人:",
+  "giftLabel": "贈り物:",
+  "totalQuestions": "合計: {count}問",
+  "@totalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openCameraAndScan": "カメラを開いて質問をスキャン",
+  "giftDialogTitle": "贈り物",
+  "giftDialogDescription": "友達の電話番号またはIDを入力し、贈り物パッケージを選択",
+  "id": "ID",
+  "selectPackage": "パッケージを選択",
+  "enterPhoneOrId": "電話番号またはIDを入力",
+  "userNotFound": "この電話番号/IDは登録されていません",
+  "confirm": "確認",
+  "confirmGiftMessage": "電話番号/ID \"{identifier}\"の\"{name}\"に\"{product}\"を贈ってもよろしいですか？",
+  "@confirmGiftMessage": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "yesGift": "はい、贈ります",
+  "user": "ユーザー",
+  "level": "レベル",
+  "todayQuestionsProgress": "今日{used}問質問しました。目標に到達するためにあと{remaining}問質問できます。",
+  "@todayQuestionsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalReached": "今日{used}問質問しました。1日の目標に到達しました！🎉",
+  "@todayGoalReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedQuestionsPro": "プロメンバーシップにより、無制限に質問できます",
+  "quotaFullPro": "クォータが満杯です。プロメンバーシップで無制限に質問できます。",
+  "noGiftPackagesAvailable": "まだ贈り物パッケージが利用できません",
+  "userNotFoundByPhone": "この電話番号で登録されたユーザーが見つかりません",
+  "userNotFoundById": "このIDで登録されたユーザーが見つかりません",
+  "noProductsAvailable": "現在利用可能な製品がありません",
+  "mostPopular": "最も人気",
+  "bestValue": "最高の価値",
+  "mostCredits": "最も多くのクレジット",
+  "dailyLimitQuestions": "1日の制限: {limit}問",
+  "@dailyLimitQuestions": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "priority": "優先",
+  "errorProductInfoFailed": "製品情報を読み込めませんでした。もう一度お試しください。",
+  "productPurchased": "{productName}を購入しました！",
+  "@productPurchased": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "creditsAdded": "+{amount}クレジットが追加されました",
+  "@creditsAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "friendPhoneNumber": "友達の電話番号",
+  "friendId": "友達のID",
+  "userIdHint": "ユーザーID",
+  "phoneNumberRequired": "電話番号を入力してください",
+  "idRequired": "IDを入力してください",
+  "credits": "クレジット",
+  "photoQualityWarning": "送信する前に、写真が鮮明でテキストが読みやすいことを確認してください。",
+  "deleteAccount": "アカウントを削除",
+  "deleteAccountTitle": "アカウントを削除するためにここにいないことを願っています 😔",
+  "deleteAccountMessage": "問題がある場合は、アプリ内からサポートリクエストを送信するか、huseyinnkc@gmail.com にメールを送信できます。",
+  "deleteAccountConfirm": "アカウントを削除してもよろしいですか？",
+  "deleteAccountCancel": "キャンセル",
+  "deleteAccountConfirmButton": "はい、アカウントを削除します",
+  "deleteAccountSuccess": "アカウントが削除されました。またお会いできることを願っています。",
+  "deleteAccountError": "アカウントの削除中にエラーが発生しました",
+  "deleteAccountNoSession": "ユーザーセッションが見つかりません。再度ログインしてください。",
+  "copiedToClipboard": "クリップボードにコピーしました",
+  "referralId": "紹介ID",
+  "referralIdHint": "友達のIDを入力してください",
+  "referralIdInfo": "紹介IDを入力すると、友達が2クレジット獲得できます！",
+  "welcomeTitle": "ようこそ！",
+  "welcomeMessage": "Bahamutファミリーにご参加いただき、ありがとうございます！",
+  "deleteAccountCountdown": "待つ",
+  "termsAcceptancePrefix": "プライバシーポリシーと利用規約を読み、同意しました。",
+  "and": "と",
+  "privacyPolicyAndTerms": "プライバシーポリシーと利用規約",
+  "signInWithGoogle": "Googleでサインイン",
+  "signUpWithGoogle": "Googleで登録",
+  "termsAcceptanceForRegister": "プライバシーポリシーと利用規約を読み、同意しました。",
+  "notRegistered": "アカウントをお持ちでないですか？",
+  "optional": "任意",
+  "accountNotFound": "アカウントが見つかりませんでした。まず登録してください。",
+  "themeDark": "ダーク",
+  "themeLight": "ライト",
+  "themeSystem": "システム",
+  "themeUpdated": "テーマが更新されました",
+  "deleteAccountWarning": "この操作は元に戻せません",
+  "noCreditsTitle": "No Credits",
+  "noCreditsMessage": "You do not have credits to solve questions. Please purchase credits from the market.",
+  "goToMarket": "Go to Market"
+}

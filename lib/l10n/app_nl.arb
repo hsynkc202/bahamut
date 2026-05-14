@@ -1,0 +1,405 @@
+﻿{
+  "@@locale": "nl",
+  "appTitle": "Bahamut",
+  "tagline": "Slimme Oplossingen",
+
+  "registerAppBarTitle": "Registreren",
+  "registerTitle": "Account aanmaken",
+  "registerSubtitle": "Word lid van Bahamut en los je vragen op",
+
+  "fullNameLabel": "Volledige naam",
+  "fullNameHint": "Je voornaam en achternaam",
+  "emailLabel": "E-mailadres",
+  "emailHint": "voorbeeld@domein.com",
+  "phoneLabel": "Telefoonnummer",
+  "phoneHint": "5XX XXX XX XX",
+  "passwordLabel": "Wachtwoord",
+  "passwordHint": "Voer je wachtwoord in",
+  "confirmPasswordLabel": "Bevestig wachtwoord",
+  "confirmPasswordHint": "Voer je wachtwoord opnieuw in",
+
+  "registerButton": "Registreren",
+  "or": "of",
+
+  "loginTitle": "Welkom",
+  "loginSubtitle": "Log in op Bahamut",
+  "loginAppBarTitle": "Inloggen",
+  "notRegistered": "Nog niet geregistreerd?",
+  "registerLink": "Registreren",
+  "alreadyRegistered": "Al geregistreerd?",
+  "loginWithEmail": "Inloggen met e-mail",
+  "loginWithPhone": "Inloggen met telefoon",
+  "phoneLoginTitle": "Inloggen met telefoon",
+  "phoneLoginSubtitle": "Voer de code in die naar je telefoon is verzonden",
+  "sendCode": "Code verzenden",
+  "phoneVerificationTitle": "Telefoonverificatie",
+  "phoneVerificationMessage": "Voer de verificatiecode in die naar {phoneNumber} is verzonden:",
+  "@phoneVerificationMessage": {
+    "placeholders": {
+      "phoneNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "newCodeSent": "Nieuwe code verzonden",
+  "resendCode": "Code opnieuw verzenden",
+  "sendingCode": "Verzenden...",
+  "verify": "Verifiëren",
+  "otpError": "Verificatiecode is onjuist",
+  "otpExpired": "Verificatiecode is verlopen. Vraag een nieuwe code aan.",
+  "otpInvalid": "Ongeldige verificatiecode",
+  "enter6DigitCode": "Voer de 6-cijferige code in",
+
+  "emailLoginTitle": "Inloggen met e-mail",
+  "emailOnlyLabel": "E-mail",
+  "cancel": "Annuleren",
+  "signIn": "Inloggen",
+
+  "searchCountry": "Land zoeken...",
+
+  "snackRegisterStarting": "Registratie starten...",
+  "snackPhone": "Telefoon",
+  "snackSigningIn": "Inloggen...",
+  "snackEmail": "E-mail",
+
+  "validationFullNameRequired": "Volledige naam is verplicht",
+  "validationEmailRequired": "E-mail is verplicht",
+  "validationEmailInvalid": "Voer een geldig e-mailadres in",
+  "validationPhoneRequired": "Telefoonnummer is verplicht",
+  "validationPasswordRequired": "Wachtwoord is verplicht",
+  "validationPasswordMin": "Wachtwoord moet minimaal 6 tekens lang zijn",
+  "validationConfirmPasswordRequired": "Bevestig je wachtwoord",
+  "validationPasswordMismatch": "Wachtwoorden komen niet overeen",
+
+  "dashboardTitle": "Dashboard",
+  "welcomeBack": "Welkom terug",
+  "dailyQuota": "Dagelijkse gebruiksquota",
+  "quotaRemaining": "Resterend",
+  "quotaUsed": "Gebruikt",
+  "proMember": "Pro Lid",
+  "freeMember": "Gratis Lid",
+  "upgradeToPro": "Upgraden naar Pro",
+  "askQuestion": "Vraag stellen",
+  "myQuestions": "Mijn vragen",
+  "reportError": "Fout melden",
+  "support": "Ondersteuning",
+  "settings": "Instellingen",
+  "logout": "Uitloggen",
+  "logoutConfirm": "Weet je zeker dat je wilt uitloggen?",
+  "yes": "Ja",
+  "no": "Nee",
+  "loading": "Laden...",
+  "errorLoadingData": "Er is een fout opgetreden bij het laden van gegevens",
+
+  "errorPhoneCheckFailed": "Er is een fout opgetreden bij het controleren van het telefoonnummer. Probeer het opnieuw.",
+  "errorPhoneNotRegistered": "Dit telefoonnummer is niet geregistreerd. Registreer je eerst.",
+  "errorEmailNotRegistered": "Dit e-mailadres is niet geregistreerd. Registreer je eerst.",
+  "errorEmailAlreadyRegistered": "Dit e-mailadres is al geregistreerd. Log in.",
+  "errorPhoneAlreadyRegistered": "Dit telefoonnummer is al geregistreerd. Log in.",
+  "errorCodeNotSent": "Code kon niet worden verzonden: {error}",
+  "@errorCodeNotSent": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorEmailEmpty": "E-mailadres kan niet leeg zijn",
+  "errorRegistrationIncomplete": "Registratie voltooid, maar sommige informatie kon niet worden opgeslagen: {error}",
+  "@errorRegistrationIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successLogin": "Inloggen succesvol!",
+  "errorPurchaseUnavailable": "Aankoop is momenteel niet beschikbaar",
+  "errorGeneric": "Fout: {error}",
+  "@errorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLogoutFailed": "Er is een fout opgetreden bij het uitloggen: {error}",
+  "@errorLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeToProMarket": "Ga naar de Markt pagina voor Pro lidmaatschap",
+  "profileEditComingSoon": "Profiel bewerken binnenkort",
+  "notificationSettingsComingSoon": "Meldingsinstellingen binnenkort",
+  "securitySettingsComingSoon": "Beveiligingsinstellingen binnenkort",
+  "restorePurchases": "Aankopen herstellen",
+  "sendCreditToFriend": "Functie om krediet naar vriend te sturen binnenkort",
+  "sendCredit": "Krediet verzenden",
+  "buy": "Kopen",
+  "ok": "OK",
+  "congratulations": "Gefeliciteerd!",
+  "creditsAddedToAccount": "{credits} Kredieten toegevoegd aan je account",
+  "@creditsAddedToAccount": {
+    "placeholders": {
+      "credits": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "Opnieuw proberen",
+  "detailedStatsComingSoon": "Gedetailleerde gebruiksstatistieken binnenkort",
+  "proMembershipComingSoon": "Pro lidmaatschap binnenkort",
+  "retentionDetailsComingSoon": "Retentiedetails binnenkort",
+  "productivityDetailsComingSoon": "Productiviteitsdetails binnenkort",
+  "opening": "{title} openen...",
+  "@opening": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingCredits": "Resterende kredieten",
+  "scanQuestionNow": "Scan nu een vraag",
+  "dailyQuestionGoal": "Dagelijks doel van 2 vragen: {used}/{total}",
+  "@dailyQuestionGoal": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayUsage": "Gebruik van vandaag",
+  "retention": "Retentie",
+  "productivity": "Productiviteit",
+  "dailyGoal": "Dagelijks doel",
+  "clubs": "Clubs",
+  "market": "Markt",
+  "profile": "Profiel",
+  "home": "Home",
+  "bahamutWorld": "Bahamut Wereld",
+  "todayWhichLesson": "Welke les pakken we vandaag aan?",
+  "chatGreetingSubtitlePart1": "Stuur een foto van je vraag",
+  "chatGreetingSubtitlePart2": "laten we het meteen oplossen.",
+  "errorFileNotFound": "Geselecteerd bestand niet gevonden",
+  "bahamutMember": "Bahamut Lid",
+  "proMembershipActive": "Pro Lidmaatschap Actief",
+  "freeMembership": "Gratis Lidmaatschap",
+  "upgrade": "Upgraden",
+  "account": "Account",
+  "myPurchases": "Mijn aankopen",
+  "accountSettings": "Accountinstellingen",
+  "editProfileInfo": "Profielinformatie bewerken",
+  "notifications": "Meldingen",
+  "security": "Beveiliging",
+  "restorePurchasesDescription": "Als je de app hebt verwijderd en opnieuw hebt geïnstalleerd, druk op deze knop om je aankopen te herstellen.",
+  "noPurchasesYet": "Nog geen aankopen",
+  "creditPackages": "Kredietpakketten",
+  "sendCreditToFriendTitle": "Krediet naar vriend verzenden",
+  "sendCreditToFriendDescription": "Stuur krediet naar je vriend",
+  "sendCreditToFriendSubtitle": "Geef kredieten cadeau aan je dierbaren",
+  "purchasesRestored": "Aankopen hersteld",
+  "solveQuestion": "Vraag oplossen",
+  "chatGreeting": "Hallo! 👋",
+  "chatGreetingSubtitle": "Stuur een foto van je vraag,\nIk leg je de oplossing uit",
+  "receivingQuestion": "Je vraag ontvangen...",
+  "solvingQuestion": "Je vraag oplossen...",
+  "errorFileNotFound": "Geselecteerd bestand niet gevonden",
+  "errorPhotoSelectionFailed": "Fout bij het selecteren van foto: {error}",
+  "@errorPhotoSelectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "photoInputPlaceholder": "Gebruik de knoppen hierboven om een foto te verzenden",
+  "selectFromGallery": "Selecteren uit galerij",
+  "takePhoto": "Foto maken",
+  "errorConnectionFailed": "Verbindingsfout. Controleer je internetverbinding.",
+  "errorTimeout": "Time-out. Probeer het opnieuw.",
+  "errorFunctionNotFound": "Functie niet gevonden. Probeer het later opnieuw.",
+  "errorSolvingQuestion": "Er is een fout opgetreden bij het oplossen van de vraag",
+  "photoSelected": "Foto geselecteerd",
+  "pressSendToSend": "Druk op de verzendknop om te verzenden",
+  "cropPhoto": "Foto bijsnijden",
+  "errorReportSuccess": "Foutrapport verzonden. Bedankt!",
+  "errorReportFailed": "Foutrapport verzenden mislukt",
+  "aiWarningMessage": "Bahamut kan fouten maken, controleer de antwoorden.",
+  "giftNote": "Dit pakket is alleen voor cadeaus. De koper kan het niet gebruiken.",
+  "giftNoteShort": "Alleen cadeau",
+  "language": "Taal",
+  "theme": "Thema",
+  "accountInfo": "Accountinformatie",
+  "accountInfoSubtitle": "Verifieer je telefoon en e-mailadres",
+  "privacy": "Privacy",
+  "termsOfService": "Servicevoorwaarden",
+  "faq": "Veelgestelde vragen",
+  "changeName": "Naam wijzigen",
+  "newName": "Nieuwe naam",
+  "save": "Opslaan",
+  "selectLanguage": "Taal selecteren",
+  "accountInformation": "Accountinformatie",
+  "email": "E-mail",
+  "phone": "Telefoon",
+  "notSpecified": "Niet gespecificeerd",
+  "verifyEmail": "E-mail verifiëren",
+  "close": "Sluiten",
+  "privacyPolicy": "Privacybeleid",
+  "privacyPolicyText": "Bahamut waardeert je privacy. Afbeeldingen die je verzendt worden alleen verwerkt voor het oplossen van vragen en worden nooit gedeeld met derden. Al je gegevens worden veilig opgeslagen.",
+  "privacyPolicyComingSoon": "Gedetailleerd privacybeleid wordt binnenkort toegevoegd.",
+  "termsOfServiceText": "Door Bahamut te gebruiken, ga je akkoord met deze voorwaarden. De applicatie is voor educatieve doeleinden en is ontworpen om te helpen bij je academische werk.",
+  "termsOfServiceComingSoon": "Gedetailleerde servicevoorwaarden worden binnenkort toegevoegd.",
+  "themeSettingsComingSoon": "Thema-instellingen worden binnenkort toegevoegd",
+  "emailVerificationComingSoon": "E-mailverificatiefunctie wordt binnenkort toegevoegd",
+  "welcomeGreeting": "WELKOM,",
+  "premium": "PREMIUM",
+  "seeAll": "Alles bekijken",
+  "gift": "Cadeau",
+  "giftNow": "Nu cadeau geven",
+  "giftDescription": "Deel onderwijs, vier succes!",
+  "giftSubtitle": "Stuur meteen een cadeau zodat je vrienden de vragen kunnen oplossen waar ze vastzitten.",
+  "recentActivities": "Recente activiteiten",
+  "noActivitiesYet": "Nog geen activiteiten",
+  "dailyProgress": "Dagelijkse voortgang",
+  "today": "Vandaag",
+  "goal": "Doel",
+  "solved": "Opgelost",
+  "remaining": "Resterend",
+  "questions": "Vragen",
+  "personal": "Persoonlijk:",
+  "giftLabel": "Cadeau:",
+  "totalQuestions": "Totaal: {count} vragen",
+  "@totalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openCameraAndScan": "Open je camera en scan je vraag",
+  "giftDialogTitle": "Cadeau",
+  "giftDialogDescription": "Voer het telefoonnummer of ID van je vriend in en selecteer een cadeaupakket",
+  "id": "ID",
+  "selectPackage": "Pakket selecteren",
+  "enterPhoneOrId": "Voer telefoonnummer of ID in",
+  "userNotFound": "Dit telefoonnummer/ID is niet geregistreerd",
+  "confirm": "Bevestigen",
+  "confirmGiftMessage": "Weet je zeker dat je \"{product}\" wilt cadeau geven aan \"{name}\" met telefoonnummer/ID \"{identifier}\"?",
+  "@confirmGiftMessage": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "yesGift": "Ja, cadeau geven",
+  "user": "Gebruiker",
+  "level": "Niveau",
+  "todayQuestionsProgress": "Je hebt vandaag {used} vragen gesteld. Je kunt nog {remaining} vragen stellen om je doel te bereiken.",
+  "@todayQuestionsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalReached": "Je hebt vandaag {used} vragen gesteld. Je hebt je dagelijkse doel bereikt! 🎉",
+  "@todayGoalReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedQuestionsPro": "Je kunt onbeperkt vragen stellen dankzij je Pro lidmaatschap",
+  "quotaFullPro": "Quota is vol. Je kunt onbeperkt vragen stellen met Pro lidmaatschap.",
+  "noGiftPackagesAvailable": "Nog geen cadeaupakketten beschikbaar",
+  "userNotFoundByPhone": "Geen gebruiker gevonden geregistreerd met dit telefoonnummer",
+  "userNotFoundById": "Geen gebruiker gevonden geregistreerd met dit ID",
+  "noProductsAvailable": "Momenteel geen producten beschikbaar",
+  "mostPopular": "Meest populair",
+  "bestValue": "Beste waarde",
+  "mostCredits": "Meeste kredieten",
+  "dailyLimitQuestions": "Dagelijkse limiet: {limit} vragen",
+  "@dailyLimitQuestions": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "priority": "Prioriteit",
+  "errorProductInfoFailed": "Productinformatie kon niet worden geladen. Probeer het opnieuw.",
+  "productPurchased": "{productName} gekocht!",
+  "@productPurchased": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "creditsAdded": "+{amount} kredieten toegevoegd",
+  "@creditsAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "friendPhoneNumber": "Telefoonnummer van vriend",
+  "friendId": "ID van vriend",
+  "userIdHint": "Gebruikers-ID",
+  "phoneNumberRequired": "Voer telefoonnummer in",
+  "idRequired": "Voer ID in",
+  "credits": "kredieten",
+  "photoQualityWarning": "Zorg ervoor dat de foto duidelijk is en de tekst leesbaar is voordat u verzendt.",
+  "deleteAccount": "Mijn Account Verwijderen",
+  "deleteAccountTitle": "We hopen dat je hier niet bent om je account te verwijderen 😔",
+  "deleteAccountMessage": "Als je problemen hebt, kun je een ondersteuningsverzoek verzenden vanuit de app of ons een e-mail sturen naar huseyinnkc@gmail.com.",
+  "deleteAccountConfirm": "Weet je zeker dat je je account wilt verwijderen?",
+  "deleteAccountCancel": "Annuleren",
+  "deleteAccountConfirmButton": "Ja, verwijder mijn account",
+  "deleteAccountSuccess": "Je account is verwijderd. We zouden je graag weer zien.",
+  "deleteAccountError": "Er is een fout opgetreden bij het verwijderen van het account",
+  "deleteAccountNoSession": "Gebruikerssessie niet gevonden. Log opnieuw in.",
+  "copiedToClipboard": "Gekopieerd naar klembord",
+  "referralId": "Verwijzings-ID",
+  "referralIdHint": "Voer het ID van je vriend in",
+  "referralIdInfo": "Als je een verwijzings-ID invoert, krijgt je vriend 2 credits!",
+  "welcomeTitle": "Welkom!",
+  "welcomeMessage": "Bedankt voor het lid worden van de Bahamut-familie!",
+  "deleteAccountCountdown": "Wachten",
+  "termsAcceptancePrefix": "Ik heb het Privacybeleid en de Servicevoorwaarden gelezen en ga ermee akkoord.",
+  "and": "en",
+  "privacyPolicyAndTerms": "Privacybeleid en Servicevoorwaarden",
+  "signInWithGoogle": "Inloggen met Google",
+  "signUpWithGoogle": "Registreren met Google",
+  "termsAcceptanceForRegister": "Ik heb het Privacybeleid en de Servicevoorwaarden gelezen en ga ermee akkoord.",
+  "notRegistered": "Heb je geen account?",
+  "optional": "Optioneel",
+  "accountNotFound": "Account niet gevonden. Registreer u eerst.",
+  "themeDark": "Donker",
+  "themeLight": "Licht",
+  "themeSystem": "Systeem",
+  "themeUpdated": "Thema bijgewerkt",
+  "deleteAccountWarning": "Deze actie kan niet ongedaan worden gemaakt",
+  "noCreditsTitle": "No Credits",
+  "noCreditsMessage": "You do not have credits to solve questions. Please purchase credits from the market.",
+  "goToMarket": "Go to Market"
+}

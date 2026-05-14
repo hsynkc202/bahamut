@@ -1,0 +1,408 @@
+﻿{
+  "@@locale": "ru",
+  "appTitle": "Bahamut",
+  "tagline": "Умные решения",
+
+  "registerAppBarTitle": "Регистрация",
+  "registerTitle": "Создать аккаунт",
+  "registerSubtitle": "Присоединяйтесь к Bahamut и решайте свои вопросы",
+
+  "fullNameLabel": "Имя и фамилия",
+  "fullNameHint": "Ваше имя и фамилия",
+  "emailLabel": "Адрес электронной почты",
+  "emailHint": "пример@домен.com",
+  "phoneLabel": "Номер телефона",
+  "phoneHint": "5XX XXX XX XX",
+  "passwordLabel": "Пароль",
+  "passwordHint": "Введите пароль",
+  "confirmPasswordLabel": "Повторите пароль",
+  "confirmPasswordHint": "Введите пароль ещё раз",
+
+  "registerButton": "Зарегистрироваться",
+  "or": "или",
+
+  "loginTitle": "Добро пожаловать",
+  "loginSubtitle": "Войдите в Bahamut",
+  "loginAppBarTitle": "Вход",
+  "notRegistered": "Не зарегистрированы?",
+  "registerLink": "Зарегистрироваться",
+  "alreadyRegistered": "Уже зарегистрированы?",
+  "loginWithEmail": "Войти по e-mail",
+  "loginWithPhone": "Войти по телефону",
+  "phoneLoginTitle": "Вход по телефону",
+  "phoneLoginSubtitle": "Введите код, отправленный на ваш телефон",
+
+  "emailLoginTitle": "Вход по e-mail",
+  "emailOnlyLabel": "E-mail",
+  "cancel": "Отмена",
+  "signIn": "Войти",
+
+  "searchCountry": "Поиск страны...",
+
+  "snackRegisterStarting": "Начинаем регистрацию...",
+  "snackPhone": "Телефон",
+  "snackSigningIn": "Выполняется вход...",
+  "snackEmail": "E-mail",
+
+  "validationFullNameRequired": "Имя и фамилия обязательны",
+  "validationEmailRequired": "E-mail обязателен",
+  "validationEmailInvalid": "Введите корректный e-mail",
+  "validationPhoneRequired": "Номер телефона обязателен",
+  "validationPasswordRequired": "Пароль обязателен",
+  "validationPasswordMin": "Пароль должен быть не короче 6 символов",
+  "validationConfirmPasswordRequired": "Подтвердите пароль",
+  "validationPasswordMismatch": "Пароли не совпадают",
+
+  "sendCode": "Отправить код",
+  "phoneVerificationTitle": "Проверка телефона",
+  "phoneVerificationMessage": "Введите код подтверждения, отправленный на {phoneNumber}:",
+  "@phoneVerificationMessage": {
+    "placeholders": {
+      "phoneNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "newCodeSent": "Новый код отправлен",
+  "resendCode": "Отправить код повторно",
+  "sendingCode": "Отправка...",
+  "verify": "Подтвердить",
+  "otpError": "Код подтверждения неверен",
+  "otpExpired": "Код подтверждения истек. Пожалуйста, запросите новый код.",
+  "otpInvalid": "Неверный код подтверждения",
+  "enter6DigitCode": "Пожалуйста, введите 6-значный код",
+
+  "dashboardTitle": "Панель управления",
+  "welcomeBack": "С возвращением",
+  "dailyQuota": "Дневная квота использования",
+  "quotaRemaining": "Осталось",
+  "quotaUsed": "Использовано",
+  "proMember": "Pro участник",
+  "freeMember": "Бесплатный участник",
+  "upgradeToPro": "Перейти на Pro",
+  "askQuestion": "Задать вопрос",
+  "myQuestions": "Мои вопросы",
+  "reportError": "Сообщить об ошибке",
+  "support": "Поддержка",
+  "settings": "Настройки",
+  "logout": "Выйти",
+  "logoutConfirm": "Вы уверены, что хотите выйти?",
+  "yes": "Да",
+  "no": "Нет",
+  "loading": "Загрузка...",
+  "errorLoadingData": "Произошла ошибка при загрузке данных",
+
+  "errorPhoneCheckFailed": "Произошла ошибка при проверке номера телефона. Пожалуйста, попробуйте снова.",
+  "errorPhoneNotRegistered": "Этот номер телефона не зарегистрирован. Пожалуйста, сначала зарегистрируйтесь.",
+  "errorEmailNotRegistered": "Этот адрес электронной почты не зарегистрирован. Пожалуйста, сначала зарегистрируйтесь.",
+  "errorEmailAlreadyRegistered": "Этот адрес электронной почты уже зарегистрирован. Пожалуйста, войдите.",
+  "errorPhoneAlreadyRegistered": "Этот номер телефона уже зарегистрирован. Пожалуйста, войдите.",
+  "errorCodeNotSent": "Не удалось отправить код: {error}",
+  "@errorCodeNotSent": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorEmailEmpty": "Адрес электронной почты не может быть пустым",
+  "errorRegistrationIncomplete": "Регистрация завершена, но некоторая информация не могла быть сохранена: {error}",
+  "@errorRegistrationIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successLogin": "Вход выполнен успешно!",
+  "errorPurchaseUnavailable": "Покупка в настоящее время недоступна",
+  "errorGeneric": "Ошибка: {error}",
+  "@errorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLogoutFailed": "Произошла ошибка при выходе: {error}",
+  "@errorLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeToProMarket": "Перейдите на страницу Маркет для Pro членства",
+  "profileEditComingSoon": "Редактирование профиля скоро появится",
+  "notificationSettingsComingSoon": "Настройки уведомлений скоро появятся",
+  "securitySettingsComingSoon": "Настройки безопасности скоро появятся",
+  "restorePurchases": "Восстановить покупки",
+  "sendCreditToFriend": "Функция отправки кредита другу скоро появится",
+  "sendCredit": "Отправить кредит",
+  "buy": "Купить",
+  "ok": "ОК",
+  "congratulations": "Поздравляем!",
+  "creditsAddedToAccount": "{credits} Кредитов добавлено на ваш счет",
+  "@creditsAddedToAccount": {
+    "placeholders": {
+      "credits": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "Повторить",
+  "detailedStatsComingSoon": "Детальная статистика использования скоро появится",
+  "proMembershipComingSoon": "Pro членство скоро появится",
+  "retentionDetailsComingSoon": "Детали удержания скоро появятся",
+  "productivityDetailsComingSoon": "Детали продуктивности скоро появятся",
+  "opening": "Открытие {title}...",
+  "@opening": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingCredits": "Оставшиеся кредиты",
+  "scanQuestionNow": "Отсканируйте вопрос сейчас",
+  "dailyQuestionGoal": "Ежедневная цель из 2 вопросов: {used}/{total}",
+  "@dailyQuestionGoal": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayUsage": "Использование сегодня",
+  "retention": "Удержание",
+  "productivity": "Продуктивность",
+  "dailyGoal": "Ежедневная цель",
+  "clubs": "Клубы",
+  "market": "Маркет",
+  "profile": "Профиль",
+  "home": "Главная",
+  "bahamutWorld": "Мир Bahamut",
+  "todayWhichLesson": "Какой урок мы решаем сегодня?",
+  "chatGreetingSubtitlePart1": "Отправьте фото вашего вопроса",
+  "chatGreetingSubtitlePart2": "давайте решим его прямо сейчас.",
+  "errorFileNotFound": "Выбранный файл не найден",
+  "bahamutMember": "Участник Bahamut",
+  "proMembershipActive": "Pro членство активно",
+  "freeMembership": "Бесплатное членство",
+  "upgrade": "Обновить",
+  "account": "Аккаунт",
+  "myPurchases": "Мои покупки",
+  "accountSettings": "Настройки аккаунта",
+  "editProfileInfo": "Редактировать информацию профиля",
+  "notifications": "Уведомления",
+  "security": "Безопасность",
+  "restorePurchasesDescription": "Если вы удалили и переустановили приложение, нажмите эту кнопку, чтобы восстановить ваши покупки.",
+  "noPurchasesYet": "Покупок пока нет",
+  "creditPackages": "Пакеты кредитов",
+  "sendCreditToFriendTitle": "Отправить кредит другу",
+  "sendCreditToFriendDescription": "Отправьте кредит своему другу",
+  "sendCreditToFriendSubtitle": "Подарите кредиты своим близким",
+  "purchasesRestored": "Покупки восстановлены",
+  "solveQuestion": "Решить вопрос",
+  "chatGreeting": "Привет! 👋",
+  "chatGreetingSubtitle": "Отправьте фото вашего вопроса,\nя объясню решение",
+  "receivingQuestion": "Получаю ваш вопрос...",
+  "solvingQuestion": "Решаю ваш вопрос...",
+  "errorFileNotFound": "Выбранный файл не найден",
+  "errorPhotoSelectionFailed": "Ошибка при выборе фото: {error}",
+  "@errorPhotoSelectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "photoInputPlaceholder": "Используйте кнопки выше, чтобы отправить фото",
+  "selectFromGallery": "Выбрать из галереи",
+  "takePhoto": "Сделать фото",
+  "errorConnectionFailed": "Ошибка подключения. Пожалуйста, проверьте ваше интернет-соединение.",
+  "errorTimeout": "Время ожидания истекло. Пожалуйста, попробуйте снова.",
+  "errorFunctionNotFound": "Функция не найдена. Пожалуйста, попробуйте позже.",
+  "errorSolvingQuestion": "Произошла ошибка при решении вопроса",
+  "photoSelected": "Фото выбрано",
+  "pressSendToSend": "Нажмите кнопку отправки для отправки",
+  "cropPhoto": "Обрезать фото",
+  "errorReportSuccess": "Отчет об ошибке отправлен. Спасибо!",
+  "errorReportFailed": "Не удалось отправить отчет об ошибке",
+  "aiWarningMessage": "Bahamut может делать ошибки, пожалуйста, проверьте ответы.",
+  "giftNote": "Этот пакет только для подарков. Покупатель не может его использовать.",
+  "giftNoteShort": "Только подарок",
+  "language": "Язык",
+  "theme": "Тема",
+  "accountInfo": "Информация об аккаунте",
+  "accountInfoSubtitle": "Подтвердите свой номер телефона и адрес электронной почты",
+  "privacy": "Конфиденциальность",
+  "termsOfService": "Условия использования",
+  "faq": "Часто задаваемые вопросы",
+  "changeName": "Изменить имя",
+  "newName": "Новое имя",
+  "save": "Сохранить",
+  "selectLanguage": "Выбрать язык",
+  "accountInformation": "Информация об аккаунте",
+  "email": "Электронная почта",
+  "phone": "Телефон",
+  "notSpecified": "Не указано",
+  "verifyEmail": "Подтвердить электронную почту",
+  "close": "Закрыть",
+  "privacyPolicy": "Политика конфиденциальности",
+  "privacyPolicyText": "Bahamut ценит вашу конфиденциальность. Отправленные вами изображения обрабатываются только для решения вопросов и никогда не передаются третьим лицам. Все ваши данные хранятся в безопасности.",
+  "privacyPolicyComingSoon": "Подробная политика конфиденциальности будет добавлена в ближайшее время.",
+  "termsOfServiceText": "Используя Bahamut, вы соглашаетесь с этими условиями. Приложение предназначено для образовательных целей и разработано, чтобы помочь вам в вашей академической работе.",
+  "termsOfServiceComingSoon": "Подробные условия использования будут добавлены в ближайшее время.",
+  "themeSettingsComingSoon": "Настройки темы будут добавлены в ближайшее время",
+  "emailVerificationComingSoon": "Функция подтверждения электронной почты будет добавлена в ближайшее время",
+  "welcomeGreeting": "ДОБРО ПОЖАЛОВАТЬ,",
+  "premium": "ПРЕМИУМ",
+  "seeAll": "Посмотреть все",
+  "gift": "Подарок",
+  "giftNow": "Подарить сейчас",
+  "giftDescription": "Делитесь образованием, празднуйте успех!",
+  "giftSubtitle": "Отправьте подарок прямо сейчас, чтобы ваши друзья могли решить вопросы, на которых они застряли.",
+  "recentActivities": "Последние активности",
+  "noActivitiesYet": "Пока нет активностей",
+  "dailyProgress": "Ежедневный прогресс",
+  "today": "Сегодня",
+  "goal": "Цель",
+  "solved": "Решено",
+  "remaining": "Осталось",
+  "questions": "Вопросы",
+  "personal": "Личное:",
+  "giftLabel": "Подарок:",
+  "totalQuestions": "Всего: {count} вопросов",
+  "@totalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openCameraAndScan": "Откройте камеру и отсканируйте свой вопрос",
+  "giftDialogTitle": "Подарок",
+  "giftDialogDescription": "Введите номер телефона или ID вашего друга и выберите подарочный пакет",
+  "id": "ID",
+  "selectPackage": "Выбрать пакет",
+  "enterPhoneOrId": "Введите номер телефона или ID",
+  "userNotFound": "Этот номер телефона/ID не зарегистрирован",
+  "confirm": "Подтвердить",
+  "confirmGiftMessage": "Вы уверены, что хотите подарить \"{product}\" пользователю \"{name}\" с номером телефона/ID \"{identifier}\"?",
+  "@confirmGiftMessage": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "yesGift": "Да, подарить",
+  "user": "Пользователь",
+  "level": "Уровень",
+  "todayQuestionsProgress": "Вы задали {used} вопросов сегодня. Вы можете задать еще {remaining} вопросов, чтобы достичь своей цели.",
+  "@todayQuestionsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalReached": "Вы задали {used} вопросов сегодня. Вы достигли своей ежедневной цели! 🎉",
+  "@todayGoalReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedQuestionsPro": "Вы можете задавать неограниченное количество вопросов благодаря вашей Pro членству",
+  "quotaFullPro": "Квота заполнена. Вы можете задавать неограниченное количество вопросов с Pro членством.",
+  "noGiftPackagesAvailable": "Подарочных пакетов пока нет",
+  "userNotFoundByPhone": "Пользователь с этим номером телефона не найден",
+  "userNotFoundById": "Пользователь с этим ID не найден",
+  "noProductsAvailable": "Продукты в настоящее время недоступны",
+  "mostPopular": "Самый популярный",
+  "bestValue": "Лучшая цена",
+  "mostCredits": "Больше всего кредитов",
+  "dailyLimitQuestions": "Дневной лимит: {limit} вопросов",
+  "@dailyLimitQuestions": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "priority": "Приоритет",
+  "errorProductInfoFailed": "Не удалось загрузить информацию о продукте. Пожалуйста, попробуйте снова.",
+  "productPurchased": "{productName} куплено!",
+  "@productPurchased": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "creditsAdded": "+{amount} кредитов добавлено",
+  "@creditsAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "friendPhoneNumber": "Номер телефона друга",
+  "friendId": "ID друга",
+  "userIdHint": "ID пользователя",
+  "phoneNumberRequired": "Пожалуйста, введите номер телефона",
+  "idRequired": "Пожалуйста, введите ID",
+  "credits": "кредитов",
+  "photoQualityWarning": "Пожалуйста, убедитесь, что фотография четкая и текст читаемый перед отправкой.",
+  "deleteAccount": "Удалить Мой Аккаунт",
+  "deleteAccountTitle": "Мы надеемся, что вы не здесь, чтобы удалить свой аккаунт 😔",
+  "deleteAccountMessage": "Если у вас есть проблемы, вы можете отправить запрос в службу поддержки из приложения или написать нам на huseyinnkc@gmail.com.",
+  "deleteAccountConfirm": "Вы уверены, что хотите удалить свой аккаунт?",
+  "deleteAccountCancel": "Отмена",
+  "deleteAccountConfirmButton": "Да, удалить мой аккаунт",
+  "deleteAccountSuccess": "Ваш аккаунт был удален. Мы хотели бы увидеть вас снова.",
+  "deleteAccountError": "Произошла ошибка при удалении аккаунта",
+  "deleteAccountNoSession": "Сессия пользователя не найдена. Пожалуйста, войдите снова.",
+  "copiedToClipboard": "Скопировано в буфер обмена",
+  "referralId": "Реферальный ID",
+  "referralIdHint": "Введите ID вашего друга",
+  "referralIdInfo": "Если вы введете реферальный ID, ваш друг получит 2 кредита!",
+  "welcomeTitle": "Добро пожаловать!",
+  "welcomeMessage": "Спасибо, что присоединились к семье Bahamut!",
+  "deleteAccountCountdown": "Подождите",
+  "termsAcceptancePrefix": "Я прочитал и согласен с Политикой конфиденциальности и Условиями использования.",
+  "and": "и",
+  "privacyPolicyAndTerms": "Политика конфиденциальности и Условия использования",
+  "signInWithGoogle": "Войти через Google",
+  "signUpWithGoogle": "Зарегистрироваться через Google",
+  "termsAcceptanceForRegister": "Я прочитал и согласен с Политикой конфиденциальности и Условиями использования.",
+  "notRegistered": "Нет аккаунта?",
+  "optional": "Необязательно",
+  "accountNotFound": "Аккаунт не найден. Пожалуйста, сначала зарегистрируйтесь.",
+  "themeDark": "Темная",
+  "themeLight": "Светлая",
+  "themeSystem": "Системная",
+  "themeUpdated": "Тема обновлена",
+  "deleteAccountWarning": "Это действие нельзя отменить",
+  "noCreditsTitle": "No Credits",
+  "noCreditsMessage": "You do not have credits to solve questions. Please purchase credits from the market.",
+  "goToMarket": "Go to Market"
+}
+
+

@@ -1,0 +1,408 @@
+{
+  "@@locale": "tr",
+  "appTitle": "Bahamut",
+  "tagline": "Akıllı Çözümler",
+
+  "registerAppBarTitle": "Kayıt Ol",
+  "registerTitle": "Hesap Oluştur",
+  "registerSubtitle": "Bahamut'a katıl ve sorularını çöz",
+
+  "fullNameLabel": "Ad Soyad",
+  "fullNameHint": "Adınız ve soyadınız",
+  "emailLabel": "E-posta Adresi",
+  "emailHint": "ornek@domain.com",
+  "phoneLabel": "Telefon Numarası",
+  "phoneHint": "5XX XXX XX XX",
+  "passwordLabel": "Şifre",
+  "passwordHint": "Şifrenizi girin",
+  "confirmPasswordLabel": "Şifre Tekrar",
+  "confirmPasswordHint": "Şifrenizi tekrar girin",
+
+  "registerButton": "Kayıt Ol",
+  "or": "veya",
+
+  "loginTitle": "Hoş Geldiniz",
+  "loginSubtitle": "Bahamut'a giriş yapın",
+  "loginAppBarTitle": "Giriş Yap",
+  "notRegistered": "Kayıtlı değil misin?",
+  "registerLink": "Kayıt Ol",
+  "alreadyRegistered": "Zaten kayıtlı mısın?",
+  "loginWithEmail": "E-posta ile Giriş Yap",
+  "loginWithPhone": "Telefon ile Giriş Yap",
+  "phoneLoginTitle": "Telefon ile Giriş",
+  "phoneLoginSubtitle": "Telefon numaranıza gönderilen kodu girin",
+  "sendCode": "Kod Gönder",
+  "phoneVerificationTitle": "Telefon Doğrulama",
+  "phoneVerificationMessage": "{phoneNumber} numarasına gönderilen doğrulama kodunu girin:",
+  "@phoneVerificationMessage": {
+    "placeholders": {
+      "phoneNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "newCodeSent": "Yeni kod gönderildi",
+  "resendCode": "Yeni kod gönder",
+  "sendingCode": "Gönderiliyor...",
+  "verify": "Doğrula",
+  "otpError": "Doğrulama kodu hatalı",
+  "otpExpired": "Doğrulama kodu süresi dolmuş. Yeni kod gönderin.",
+  "otpInvalid": "Geçersiz doğrulama kodu",
+  "enter6DigitCode": "Lütfen 6 haneli kodu girin",
+
+  "emailLoginTitle": "E-posta ile Giriş",
+  "emailOnlyLabel": "E-posta",
+  "cancel": "İptal",
+  "signIn": "Giriş Yap",
+
+  "searchCountry": "Ülke ara...",
+
+  "snackRegisterStarting": "Kayıt işlemi başlatılıyor...",
+  "snackPhone": "Telefon",
+  "snackSigningIn": "Giriş yapılıyor...",
+  "snackEmail": "E-posta",
+
+  "validationFullNameRequired": "Ad soyad gereklidir",
+  "validationEmailRequired": "E-posta adresi gereklidir",
+  "validationEmailInvalid": "Geçerli bir e-posta adresi girin",
+  "validationPhoneRequired": "Telefon numarası gereklidir",
+  "validationPasswordRequired": "Şifre gereklidir",
+  "validationPasswordMin": "Şifre en az 6 karakter olmalıdır",
+  "validationConfirmPasswordRequired": "Şifre tekrar gereklidir",
+  "validationPasswordMismatch": "Şifreler eşleşmiyor",
+
+  "dashboardTitle": "Dashboard",
+  "welcomeBack": "Hoş Geldiniz",
+  "dailyQuota": "Günlük Kullanım Hakkı",
+  "quotaRemaining": "Kalan",
+  "quotaUsed": "Kullanılan",
+  "proMember": "Pro Üye",
+  "freeMember": "Ücretsiz Üye",
+  "upgradeToPro": "Pro'ya Yükselt",
+  "askQuestion": "Soru Sor",
+  "myQuestions": "Sorularım",
+  "reportError": "Hata Bildir",
+  "support": "Destek",
+  "settings": "Ayarlar",
+  "logout": "Çıkış Yap",
+  "logoutConfirm": "Çıkış yapmak istediğinize emin misiniz?",
+  "yes": "Evet",
+  "no": "Hayır",
+  "loading": "Yükleniyor...",
+  "errorLoadingData": "Veriler yüklenirken bir hata oluştu",
+
+  "errorPhoneCheckFailed": "Telefon numarası kontrol edilirken bir hata oluştu. Lütfen tekrar deneyin.",
+  "errorPhoneNotRegistered": "Bu telefon numarası kayıtlı değil. Lütfen önce kayıt olun.",
+  "errorEmailNotRegistered": "Bu e-posta adresi kayıtlı değil. Lütfen önce kayıt olun.",
+  "errorEmailAlreadyRegistered": "Bu e-posta adresi zaten kayıtlı. Lütfen giriş yapın.",
+  "errorPhoneAlreadyRegistered": "Bu telefon numarası zaten kayıtlı. Lütfen giriş yapın.",
+  "errorCodeNotSent": "Kod gönderilemedi: {error}",
+  "@errorCodeNotSent": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorEmailEmpty": "Email adresi boş olamaz",
+  "errorRegistrationIncomplete": "Kayıt tamamlandı ancak bazı bilgiler kaydedilemedi: {error}",
+  "@errorRegistrationIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successLogin": "Giriş başarılı!",
+  "errorPurchaseUnavailable": "Satın alma şu anda kullanılamıyor",
+  "errorGeneric": "Hata: {error}",
+  "@errorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLogoutFailed": "Çıkış yapılırken bir hata oluştu: {error}",
+  "@errorLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeToProMarket": "Pro üyelik için Market sayfasına gidin",
+  "profileEditComingSoon": "Profil düzenleme yakında eklenecek",
+  "notificationSettingsComingSoon": "Bildirim ayarları yakında eklenecek",
+  "securitySettingsComingSoon": "Güvenlik ayarları yakında eklenecek",
+  "restorePurchases": "Satın Almaları Geri Yükle",
+  "sendCreditToFriend": "Arkadaşa kredi gönderme özelliği yakında eklenecek",
+  "sendCredit": "Kredi Gönder",
+  "buy": "Satın Al",
+  "ok": "Tamam",
+  "congratulations": "Tebrikler!",
+  "creditsAddedToAccount": "{credits} Kredi Hesabına Tanımlandı",
+  "@creditsAddedToAccount": {
+    "placeholders": {
+      "credits": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "Tekrar Dene",
+  "detailedStatsComingSoon": "Detaylı kullanım istatistikleri yakında eklenecek",
+  "proMembershipComingSoon": "Pro üyelik yakında eklenecek",
+  "retentionDetailsComingSoon": "Retention detayları yakında eklenecek",
+  "productivityDetailsComingSoon": "Productivity detayları yakında eklenecek",
+  "opening": "{title} açılıyor...",
+  "@opening": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingCredits": "Kalan Kredi",
+  "scanQuestionNow": "Hemen bir soru tara",
+  "dailyQuestionGoal": "Günlük 2 Soru Hedefi: {used}/{total}",
+  "@dailyQuestionGoal": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayUsage": "Bugünkü Kullanım",
+  "retention": "Retention",
+  "productivity": "Productivity",
+  "dailyGoal": "Günlük Hedef",
+  "clubs": "Kulüpler",
+  "market": "Market",
+  "profile": "Profil",
+  "home": "Ana Sayfa",
+  "bahamutWorld": "Bahamut Dünyası",
+  "todayWhichLesson": "Bugün hangi dersi hallediyoruz?",
+  "chatGreetingSubtitlePart1": "Soru fotoğrafını gönder",
+  "chatGreetingSubtitlePart2": "hemen çözelim.",
+  "errorFileNotFound": "Seçilen dosya bulunamadı",
+  "bahamutMember": "Bahamut Üyesi",
+  "proMembershipActive": "Pro Üyelik Aktif",
+  "freeMembership": "Ücretsiz Üyelik",
+  "upgrade": "Yükselt",
+  "account": "Hesap",
+  "myPurchases": "Satın Almalarım",
+  "accountSettings": "Hesap Ayarları",
+  "editProfileInfo": "Profil Bilgilerini Düzenle",
+  "notifications": "Bildirimler",
+  "security": "Güvenlik",
+  "restorePurchasesDescription": "Uygulamayı silip yeniden yüklediyseniz, satın almalarınızı geri yüklemek için bu butona basın.",
+  "noPurchasesYet": "Henüz satın almanız yok",
+  "creditPackages": "Kredi Paketleri",
+  "sendCreditToFriendTitle": "Arkadaşa Kredi Gönder",
+  "sendCreditToFriendDescription": "Arkadaşınıza kredi gönderin",
+  "sendCreditToFriendSubtitle": "Sevdiklerinize kredi hediye edin",
+  "purchasesRestored": "Satın almalar geri yüklendi",
+  "solveQuestion": "Soru Çöz",
+  "chatGreeting": "Merhaba! 👋",
+  "chatGreetingSubtitle": "Sorunuzun fotoğrafını gönderin,\nsize çözümü anlatayım",
+  "receivingQuestion": "Sorunuz alınıyor...",
+  "solvingQuestion": "Sorunuz çözülüyor...",
+  "errorFileNotFound": "Seçilen dosya bulunamadı",
+  "errorPhotoSelectionFailed": "Fotoğraf seçilirken hata oluştu: {error}",
+  "@errorPhotoSelectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "photoInputPlaceholder": "Soru veya fotoğraf...",
+  "selectFromGallery": "Galeriden seç",
+  "takePhoto": "Kamera ile çek",
+  "errorConnectionFailed": "Bağlantı hatası. İnternet bağlantınızı kontrol edin.",
+  "errorTimeout": "Zaman aşımı. Lütfen tekrar deneyin.",
+  "errorFunctionNotFound": "Fonksiyon bulunamadı. Lütfen daha sonra tekrar deneyin.",
+  "errorSolvingQuestion": "Soru çözülürken hata oluştu",
+  "photoSelected": "Fotoğraf seçildi",
+  "pressSendToSend": "Göndermek için ok butonuna basın",
+  "cropPhoto": "Fotoğrafı Kırp",
+  "errorReportSuccess": "Hata raporu gönderildi. Teşekkürler!",
+  "errorReportFailed": "Hata raporu gönderilemedi",
+  "aiWarningMessage": "Bahamut bazen hata yapabilir, cevapları kontrol edin.",
+  "giftNote": "Bu paket sadece hediye içindir. Satın alan kullanamaz.",
+  "giftNoteShort": "Sadece hediye",
+  "language": "Dil",
+  "theme": "Tema",
+  "accountInfo": "Hesap bilgileri",
+  "accountInfoSubtitle": "Telefon ve e-posta adresinizi doğrulayın",
+  "privacy": "Gizlilik",
+  "termsOfService": "Kullanım Koşulları",
+  "faq": "Sıkça Sorulan Sorular",
+  "changeName": "İsmini Değiştir",
+  "newName": "Yeni isim",
+  "save": "Kaydet",
+  "selectLanguage": "Dil Seç",
+  "accountInformation": "Hesap Bilgileri",
+  "email": "E-posta",
+  "phone": "Telefon",
+  "notSpecified": "Belirtilmemiş",
+  "verifyEmail": "E-postayı Doğrula",
+  "close": "Kapat",
+  "privacyPolicy": "Gizlilik Politikası",
+  "privacyPolicyText": "Bahamut gizliliğinize önem verir. Gönderdiğiniz görseller sadece soru çözümü için işlenir ve üçüncü taraflarla paylaşılmaz. Tüm verileriniz güvenli bir şekilde saklanır.",
+  "privacyPolicyComingSoon": "Detaylı gizlilik politikası yakında eklenecektir.",
+  "termsOfServiceText": "Bahamut'u kullanarak bu koşulları kabul etmiş olursunuz. Uygulama eğitim amaçlıdır ve akademik çalışmalarınızda yardımcı olmak için tasarlanmıştır.",
+  "termsOfServiceComingSoon": "Detaylı kullanım koşulları yakında eklenecektir.",
+  "themeSettingsComingSoon": "Tema ayarları yakında eklenecek",
+  "emailVerificationComingSoon": "E-posta doğrulama özelliği yakında eklenecek",
+  "welcomeGreeting": "HOŞ GELDİN,",
+  "premium": "PREMIUM",
+  "seeAll": "Tümünü Gör",
+  "gift": "Hediye Et",
+  "giftNow": "Hemen Hediye Et",
+  "giftDescription": "Eğitimi paylaş, başarısını kutla!",
+  "giftSubtitle": "Arkadaşlarının takıldığı soruları çözebilmesi için hemen hediye gönderebilirsin.",
+  "recentActivities": "Son Aktivitelerin",
+  "noActivitiesYet": "Henüz aktivite yok",
+  "dailyProgress": "Günlük Gelişim",
+  "today": "Bugün",
+  "goal": "Hedef",
+  "solved": "Çözülen",
+  "remaining": "Kalan",
+  "questions": "Soru",
+  "personal": "Kişisel:",
+  "giftLabel": "Hediye:",
+  "totalQuestions": "Toplam: {count} soru",
+  "@totalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openCameraAndScan": "Kameranızı açın ve sorunuzu tarayın",
+  "giftDialogTitle": "Hediye Et",
+  "giftDialogDescription": "Arkadaşının telefon numarası veya ID'sini gir ve hediye paketi seç",
+  "phone": "Telefon",
+  "id": "ID",
+  "selectPackage": "Paket Seç",
+  "enterPhoneOrId": "Telefon numarası veya ID girin",
+  "userNotFound": "Bu telefon numarası/ID kayıtlı değil",
+  "confirm": "Onay",
+  "confirmGiftMessage": "Telefon numarası/ID'si \"{identifier}\" olan \"{name}\" kişisine \"{product}\" hediye etmek istediğine emin misin?",
+  "@confirmGiftMessage": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "yesGift": "Evet, Hediye Et",
+  "user": "Kullanıcı",
+  "level": "Level",
+  "todayQuestionsProgress": "Bugün {used} soru sordunuz. Hedefinize ulaşmak için {remaining} soru daha sorabilirsiniz.",
+  "@todayQuestionsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalReached": "Bugün {used} soru sordunuz. Günlük hedefinize ulaştınız! 🎉",
+  "@todayGoalReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedQuestionsPro": "Pro üyeliğiniz sayesinde sınırsız soru sorabilirsiniz",
+  "quotaFullPro": "Kota doldu. Pro üyelik ile sınırsız soru sorabilirsiniz.",
+  "noGiftPackagesAvailable": "Henüz hediye paketi bulunmuyor",
+  "userNotFoundByPhone": "Bu telefon numarasına kayıtlı kullanıcı bulunamadı",
+  "userNotFoundById": "Bu ID'ye kayıtlı kullanıcı bulunamadı",
+  "noProductsAvailable": "Şu anda ürün bulunmamaktadır",
+  "mostPopular": "En popüler",
+  "bestValue": "En iyi değer",
+  "mostCredits": "En çok kredi",
+  "dailyLimitQuestions": "Günlük limit: {limit} soru",
+  "@dailyLimitQuestions": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "priority": "Öncelikli",
+  "errorProductInfoFailed": "Ürün bilgileri yüklenemedi. Lütfen tekrar deneyin.",
+  "productPurchased": "{productName} satın alındı!",
+  "@productPurchased": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "creditsAdded": "+{amount} kredi eklendi",
+  "@creditsAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "friendPhoneNumber": "Arkadaşının Telefon Numarası",
+  "friendId": "Arkadaşının ID'si",
+  "userIdHint": "Kullanıcı ID'si",
+  "phoneNumberRequired": "Lütfen telefon numarası girin",
+  "idRequired": "Lütfen ID girin",
+  "credits": "kredi",
+  "photoQualityWarning": "Göndermeden önce fotoğrafın net ve yazının okunabilir olduğundan emin olun.",
+  "deleteAccount": "Hesabımı Sil",
+  "deleteAccountTitle": "Umarım hesabını silmek için burada değilsindir 😔",
+  "deleteAccountMessage": "Eğer bir sorun varsa uygulama içinden destek talebi gönderebilir veya huseyinnkc@gmail.com adresine e-posta atabilirsin.",
+  "deleteAccountConfirm": "Hesabını silmek istediğine emin misin?",
+  "deleteAccountCancel": "Vazgeç",
+  "deleteAccountConfirmButton": "Evet, hesabımı sil",
+  "deleteAccountSuccess": "Hesabın silindi. Seni tekrar görmek isteriz.",
+  "deleteAccountError": "Hesap silinirken bir hata oluştu",
+  "deleteAccountNoSession": "Kullanıcı oturumu bulunamadı. Lütfen tekrar giriş yapın.",
+  "copiedToClipboard": "Panoya kopyalandı",
+  "referralId": "Referans ID",
+  "referralIdHint": "Arkadaşınızın ID'sini girin",
+  "referralIdInfo": "Referans ID girerseniz, arkadaşınız 2 kredi kazanır!",
+  "welcomeTitle": "Hoş Geldin!",
+  "welcomeMessage": "Bahamut ailesine katıldığın için teşekkürler!",
+  "deleteAccountCountdown": "Bekle",
+  "termsAcceptancePrefix": "Gizlilik Politikası ve Kullanım Koşullarını okudum ve kabul ediyorum.",
+  "and": "ve",
+  "privacyPolicyAndTerms": "Gizlilik Politikası ve Kullanım Koşulları",
+  "signInWithGoogle": "Google ile Giriş Yap",
+  "signUpWithGoogle": "Google ile Kayıt Ol",
+  "termsAcceptanceForRegister": "Gizlilik politikası ve kullanım koşullarını okudum, kabul ediyorum.",
+  "notRegistered": "Hesabınız yok mu?",
+  "optional": "İsteğe Bağlı",
+  "accountNotFound": "Hesabınız bulunamadı. Lütfen önce kayıt olun.",
+  "themeDark": "Koyu",
+  "themeLight": "Açık",
+  "themeSystem": "Sistem",
+  "themeUpdated": "Tema güncellendi",
+  "deleteAccountWarning": "Bu işlem geri alınamaz",
+  "noCreditsTitle": "Soru Sorma Hakkın Kalmadı",
+  "noCreditsMessage": "Soru sorma hakkın kalmadı, istersen marketten avantajlı paketlerimize bakabilirsin.",
+  "goToMarket": "Markete Git"
+}
+
+

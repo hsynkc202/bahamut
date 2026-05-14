@@ -1,0 +1,408 @@
+﻿{
+  "@@locale": "zh",
+  "appTitle": "Bahamut",
+  "tagline": "智能解答",
+
+  "registerAppBarTitle": "注册",
+  "registerTitle": "创建账号",
+  "registerSubtitle": "加入 Bahamut，解决你的问题",
+
+  "fullNameLabel": "姓名",
+  "fullNameHint": "请输入姓名",
+  "emailLabel": "邮箱地址",
+  "emailHint": "example@domain.com",
+  "phoneLabel": "电话号码",
+  "phoneHint": "5XX XXX XX XX",
+  "passwordLabel": "密码",
+  "passwordHint": "请输入密码",
+  "confirmPasswordLabel": "确认密码",
+  "confirmPasswordHint": "请再次输入密码",
+
+  "registerButton": "注册",
+  "or": "或",
+
+  "loginTitle": "欢迎",
+  "loginSubtitle": "登录 Bahamut",
+  "loginAppBarTitle": "登录",
+  "notRegistered": "还没有账号？",
+  "registerLink": "注册",
+  "alreadyRegistered": "已有账号？",
+  "loginWithEmail": "使用邮箱登录",
+  "loginWithPhone": "使用手机登录",
+  "phoneLoginTitle": "使用手机登录",
+  "phoneLoginSubtitle": "输入发送到您手机的验证码",
+
+  "emailLoginTitle": "邮箱登录",
+  "emailOnlyLabel": "邮箱",
+  "cancel": "取消",
+  "signIn": "登录",
+
+  "searchCountry": "搜索国家...",
+
+  "snackRegisterStarting": "正在开始注册...",
+  "snackPhone": "电话",
+  "snackSigningIn": "正在登录...",
+  "snackEmail": "邮箱",
+
+  "validationFullNameRequired": "姓名为必填项",
+  "validationEmailRequired": "邮箱为必填项",
+  "validationEmailInvalid": "请输入有效的邮箱",
+  "validationPhoneRequired": "电话号码为必填项",
+  "validationPasswordRequired": "密码为必填项",
+  "validationPasswordMin": "密码至少需要 6 个字符",
+  "validationConfirmPasswordRequired": "请确认密码",
+  "validationPasswordMismatch": "两次输入的密码不一致",
+
+  "sendCode": "发送验证码",
+  "phoneVerificationTitle": "手机验证",
+  "phoneVerificationMessage": "请输入发送到 {phoneNumber} 的验证码:",
+  "@phoneVerificationMessage": {
+    "placeholders": {
+      "phoneNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "newCodeSent": "新验证码已发送",
+  "resendCode": "重新发送验证码",
+  "sendingCode": "发送中...",
+  "verify": "验证",
+  "otpError": "验证码错误",
+  "otpExpired": "验证码已过期。请请求新验证码。",
+  "otpInvalid": "无效的验证码",
+  "enter6DigitCode": "请输入6位验证码",
+
+  "dashboardTitle": "仪表板",
+  "welcomeBack": "欢迎回来",
+  "dailyQuota": "每日使用配额",
+  "quotaRemaining": "剩余",
+  "quotaUsed": "已使用",
+  "proMember": "Pro会员",
+  "freeMember": "免费会员",
+  "upgradeToPro": "升级到Pro",
+  "askQuestion": "提问",
+  "myQuestions": "我的问题",
+  "reportError": "报告错误",
+  "support": "支持",
+  "settings": "设置",
+  "logout": "退出登录",
+  "logoutConfirm": "您确定要退出登录吗？",
+  "yes": "是",
+  "no": "否",
+  "loading": "加载中...",
+  "errorLoadingData": "加载数据时发生错误",
+
+  "errorPhoneCheckFailed": "检查电话号码时发生错误。请重试。",
+  "errorPhoneNotRegistered": "此电话号码未注册。请先注册。",
+  "errorEmailNotRegistered": "此电子邮件地址未注册。请先注册。",
+  "errorEmailAlreadyRegistered": "此电子邮件地址已注册。请登录。",
+  "errorPhoneAlreadyRegistered": "此电话号码已注册。请登录。",
+  "errorCodeNotSent": "无法发送验证码: {error}",
+  "@errorCodeNotSent": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorEmailEmpty": "电子邮件地址不能为空",
+  "errorRegistrationIncomplete": "注册完成，但某些信息无法保存: {error}",
+  "@errorRegistrationIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successLogin": "登录成功！",
+  "errorPurchaseUnavailable": "购买目前不可用",
+  "errorGeneric": "错误: {error}",
+  "@errorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLogoutFailed": "退出登录时发生错误: {error}",
+  "@errorLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeToProMarket": "前往市场页面获取Pro会员资格",
+  "profileEditComingSoon": "个人资料编辑即将推出",
+  "notificationSettingsComingSoon": "通知设置即将推出",
+  "securitySettingsComingSoon": "安全设置即将推出",
+  "restorePurchases": "恢复购买",
+  "sendCreditToFriend": "向朋友发送积分功能即将推出",
+  "sendCredit": "发送积分",
+  "buy": "购买",
+  "ok": "确定",
+  "congratulations": "恭喜！",
+  "creditsAddedToAccount": "已向您的账户添加 {credits} 积分",
+  "@creditsAddedToAccount": {
+    "placeholders": {
+      "credits": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "重试",
+  "detailedStatsComingSoon": "详细使用统计即将推出",
+  "proMembershipComingSoon": "Pro会员资格即将推出",
+  "retentionDetailsComingSoon": "留存详情即将推出",
+  "productivityDetailsComingSoon": "生产力详情即将推出",
+  "opening": "正在打开 {title}...",
+  "@opening": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingCredits": "剩余积分",
+  "scanQuestionNow": "立即扫描问题",
+  "dailyQuestionGoal": "每日2个问题目标: {used}/{total}",
+  "@dailyQuestionGoal": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayUsage": "今日使用",
+  "retention": "留存",
+  "productivity": "生产力",
+  "dailyGoal": "每日目标",
+  "clubs": "俱乐部",
+  "market": "市场",
+  "profile": "个人资料",
+  "home": "首页",
+  "bahamutWorld": "Bahamut世界",
+  "todayWhichLesson": "今天我们要解决哪一课？",
+  "chatGreetingSubtitlePart1": "发送您问题的照片",
+  "chatGreetingSubtitlePart2": "让我们立即解决它。",
+  "errorFileNotFound": "找不到所选文件",
+  "bahamutMember": "Bahamut会员",
+  "proMembershipActive": "Pro会员资格已激活",
+  "freeMembership": "免费会员资格",
+  "upgrade": "升级",
+  "account": "账户",
+  "myPurchases": "我的购买",
+  "accountSettings": "账户设置",
+  "editProfileInfo": "编辑个人资料信息",
+  "notifications": "通知",
+  "security": "安全",
+  "restorePurchasesDescription": "如果您已删除并重新安装了应用程序，请按此按钮以恢复您的购买。",
+  "noPurchasesYet": "还没有购买",
+  "creditPackages": "积分套餐",
+  "sendCreditToFriendTitle": "向朋友发送积分",
+  "sendCreditToFriendDescription": "向您的朋友发送积分",
+  "sendCreditToFriendSubtitle": "向您所爱的人赠送积分",
+  "purchasesRestored": "购买已恢复",
+  "solveQuestion": "解答问题",
+  "chatGreeting": "你好！👋",
+  "chatGreetingSubtitle": "发送您的问题照片，\n我会为您解释解决方案",
+  "receivingQuestion": "正在接收您的问题...",
+  "solvingQuestion": "正在解答您的问题...",
+  "errorFileNotFound": "找不到所选文件",
+  "errorPhotoSelectionFailed": "选择照片时出错: {error}",
+  "@errorPhotoSelectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "photoInputPlaceholder": "使用上面的按钮发送照片",
+  "selectFromGallery": "从相册选择",
+  "takePhoto": "拍照",
+  "errorConnectionFailed": "连接错误。请检查您的互联网连接。",
+  "errorTimeout": "超时。请重试。",
+  "errorFunctionNotFound": "找不到功能。请稍后再试。",
+  "errorSolvingQuestion": "解答问题时发生错误",
+  "photoSelected": "已选择照片",
+  "pressSendToSend": "按发送按钮发送",
+  "cropPhoto": "裁剪照片",
+  "errorReportSuccess": "错误报告已发送。谢谢！",
+  "errorReportFailed": "发送错误报告失败",
+  "aiWarningMessage": "Bahamut可能会出错，请检查答案。",
+  "giftNote": "此套餐仅用于礼品。购买者无法使用。",
+  "giftNoteShort": "仅礼品",
+  "language": "语言",
+  "theme": "主题",
+  "accountInfo": "账户信息",
+  "accountInfoSubtitle": "验证您的电话号码和电子邮件地址",
+  "privacy": "隐私",
+  "termsOfService": "服务条款",
+  "faq": "常见问题",
+  "changeName": "更改名称",
+  "newName": "新名称",
+  "save": "保存",
+  "selectLanguage": "选择语言",
+  "accountInformation": "账户信息",
+  "email": "电子邮件",
+  "phone": "电话",
+  "notSpecified": "未指定",
+  "verifyEmail": "验证电子邮件",
+  "close": "关闭",
+  "privacyPolicy": "隐私政策",
+  "privacyPolicyText": "Bahamut重视您的隐私。您发送的图像仅用于解答问题，绝不会与第三方共享。您的所有数据都安全存储。",
+  "privacyPolicyComingSoon": "详细的隐私政策将很快添加。",
+  "termsOfServiceText": "使用Bahamut即表示您同意这些条款。该应用程序用于教育目的，旨在帮助您的学术工作。",
+  "termsOfServiceComingSoon": "详细的服务条款将很快添加。",
+  "themeSettingsComingSoon": "主题设置将很快添加",
+  "emailVerificationComingSoon": "电子邮件验证功能将很快添加",
+  "welcomeGreeting": "欢迎,",
+  "premium": "高级版",
+  "seeAll": "查看全部",
+  "gift": "礼物",
+  "giftNow": "立即赠送",
+  "giftDescription": "分享教育，庆祝成功！",
+  "giftSubtitle": "立即发送礼物，让您的朋友可以解决他们遇到的问题。",
+  "recentActivities": "最近的活动",
+  "noActivitiesYet": "还没有活动",
+  "dailyProgress": "每日进度",
+  "today": "今天",
+  "goal": "目标",
+  "solved": "已解决",
+  "remaining": "剩余",
+  "questions": "问题",
+  "personal": "个人:",
+  "giftLabel": "礼物:",
+  "totalQuestions": "总计: {count} 个问题",
+  "@totalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openCameraAndScan": "打开相机并扫描您的问题",
+  "giftDialogTitle": "礼物",
+  "giftDialogDescription": "输入您朋友的电话号码或ID，然后选择一个礼物包",
+  "id": "ID",
+  "selectPackage": "选择套餐",
+  "enterPhoneOrId": "输入电话号码或ID",
+  "userNotFound": "此电话号码/ID未注册",
+  "confirm": "确认",
+  "confirmGiftMessage": "您确定要向电话号码/ID为\"{identifier}\"的\"{name}\"赠送\"{product}\"吗？",
+  "@confirmGiftMessage": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "yesGift": "是的，赠送",
+  "user": "用户",
+  "level": "等级",
+  "todayQuestionsProgress": "您今天问了 {used} 个问题。您还可以问 {remaining} 个问题来达到目标。",
+  "@todayQuestionsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalReached": "您今天问了 {used} 个问题。您已达到每日目标！🎉",
+  "@todayGoalReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedQuestionsPro": "由于您的Pro会员资格，您可以提出无限的问题",
+  "quotaFullPro": "配额已满。使用Pro会员资格可以提出无限的问题。",
+  "noGiftPackagesAvailable": "还没有可用的礼物包",
+  "userNotFoundByPhone": "未找到使用此电话号码注册的用户",
+  "userNotFoundById": "未找到使用此ID注册的用户",
+  "noProductsAvailable": "目前没有可用的产品",
+  "mostPopular": "最受欢迎",
+  "bestValue": "最佳价值",
+  "mostCredits": "最多积分",
+  "dailyLimitQuestions": "每日限制: {limit} 个问题",
+  "@dailyLimitQuestions": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "priority": "优先",
+  "errorProductInfoFailed": "无法加载产品信息。请重试。",
+  "productPurchased": "{productName} 已购买！",
+  "@productPurchased": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "creditsAdded": "+{amount} 积分已添加",
+  "@creditsAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "friendPhoneNumber": "朋友的电话号码",
+  "friendId": "朋友的ID",
+  "userIdHint": "用户ID",
+  "phoneNumberRequired": "请输入电话号码",
+  "idRequired": "请输入ID",
+  "credits": "积分",
+  "photoQualityWarning": "发送前请确保照片清晰且文字可读。",
+  "deleteAccount": "删除我的账户",
+  "deleteAccountTitle": "我们希望您不是来删除账户的 😔",
+  "deleteAccountMessage": "如果您有任何问题，可以从应用内发送支持请求或发送电子邮件至 huseyinnkc@gmail.com。",
+  "deleteAccountConfirm": "您确定要删除您的账户吗？",
+  "deleteAccountCancel": "取消",
+  "deleteAccountConfirmButton": "是的，删除我的账户",
+  "deleteAccountSuccess": "您的账户已被删除。我们希望能再次见到您。",
+  "deleteAccountError": "删除账户时发生错误",
+  "deleteAccountNoSession": "未找到用户会话。请重新登录。",
+  "copiedToClipboard": "已复制到剪贴板",
+  "referralId": "推荐ID",
+  "referralIdHint": "输入您朋友的ID",
+  "referralIdInfo": "如果您输入推荐ID，您的朋友将获得2个积分！",
+  "welcomeTitle": "欢迎！",
+  "welcomeMessage": "感谢您加入Bahamut大家庭！",
+  "deleteAccountCountdown": "等待",
+  "termsAcceptancePrefix": "我已阅读并同意隐私政策和服务条款。",
+  "and": "和",
+  "privacyPolicyAndTerms": "隐私政策和服务条款",
+  "signInWithGoogle": "使用 Google 登录",
+  "signUpWithGoogle": "使用 Google 注册",
+  "termsAcceptanceForRegister": "我已阅读并同意隐私政策和服务条款。",
+  "notRegistered": "没有账户？",
+  "optional": "可选",
+  "accountNotFound": "未找到账户。请先注册。",
+  "themeDark": "深色",
+  "themeLight": "浅色",
+  "themeSystem": "系统",
+  "themeUpdated": "主题已更新",
+  "deleteAccountWarning": "此操作无法撤销",
+  "noCreditsTitle": "No Credits",
+  "noCreditsMessage": "You do not have credits to solve questions. Please purchase credits from the market.",
+  "goToMarket": "Go to Market"
+}
+
+

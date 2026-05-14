@@ -1,0 +1,405 @@
+﻿{
+  "@@locale": "ar",
+  "appTitle": "Bahاموت",
+  "tagline": "حلول ذكية",
+
+  "registerAppBarTitle": "التسجيل",
+  "registerTitle": "إنشاء حساب",
+  "registerSubtitle": "انضم إلى Bahاموت وحل أسئلتك",
+
+  "fullNameLabel": "الاسم الكامل",
+  "fullNameHint": "اسمك واسم العائلة",
+  "emailLabel": "عنوان البريد الإلكتروني",
+  "emailHint": "example@domain.com",
+  "phoneLabel": "رقم الهاتف",
+  "phoneHint": "5XX XXX XX XX",
+  "passwordLabel": "كلمة المرور",
+  "passwordHint": "أدخل كلمة المرور",
+  "confirmPasswordLabel": "تأكيد كلمة المرور",
+  "confirmPasswordHint": "أعد إدخال كلمة المرور",
+
+  "registerButton": "التسجيل",
+  "or": "أو",
+
+  "loginTitle": "مرحباً",
+  "loginSubtitle": "تسجيل الدخول إلى Bahاموت",
+  "loginAppBarTitle": "تسجيل الدخول",
+  "notRegistered": "غير مسجل؟",
+  "registerLink": "التسجيل",
+  "alreadyRegistered": "مسجل بالفعل؟",
+  "loginWithEmail": "تسجيل الدخول بالبريد الإلكتروني",
+  "loginWithPhone": "تسجيل الدخول بالهاتف",
+  "phoneLoginTitle": "تسجيل الدخول بالهاتف",
+  "phoneLoginSubtitle": "أدخل الرمز المرسل إلى هاتفك",
+  "sendCode": "إرسال الرمز",
+  "phoneVerificationTitle": "التحقق من الهاتف",
+  "phoneVerificationMessage": "أدخل رمز التحقق المرسل إلى {phoneNumber}:",
+  "@phoneVerificationMessage": {
+    "placeholders": {
+      "phoneNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "newCodeSent": "تم إرسال رمز جديد",
+  "resendCode": "إعادة إرسال الرمز",
+  "sendingCode": "جاري الإرسال...",
+  "verify": "التحقق",
+  "otpError": "رمز التحقق غير صحيح",
+  "otpExpired": "انتهت صلاحية رمز التحقق. يرجى طلب رمز جديد.",
+  "otpInvalid": "رمز تحقق غير صالح",
+  "enter6DigitCode": "يرجى إدخال الرمز المكون من 6 أرقام",
+
+  "emailLoginTitle": "تسجيل الدخول بالبريد الإلكتروني",
+  "emailOnlyLabel": "البريد الإلكتروني",
+  "cancel": "إلغاء",
+  "signIn": "تسجيل الدخول",
+
+  "searchCountry": "البحث عن البلد...",
+
+  "snackRegisterStarting": "بدء التسجيل...",
+  "snackPhone": "الهاتف",
+  "snackSigningIn": "جاري تسجيل الدخول...",
+  "snackEmail": "البريد الإلكتروني",
+
+  "validationFullNameRequired": "الاسم الكامل مطلوب",
+  "validationEmailRequired": "البريد الإلكتروني مطلوب",
+  "validationEmailInvalid": "أدخل بريد إلكتروني صالح",
+  "validationPhoneRequired": "رقم الهاتف مطلوب",
+  "validationPasswordRequired": "كلمة المرور مطلوبة",
+  "validationPasswordMin": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+  "validationConfirmPasswordRequired": "يرجى تأكيد كلمة المرور",
+  "validationPasswordMismatch": "كلمات المرور غير متطابقة",
+
+  "dashboardTitle": "لوحة التحكم",
+  "welcomeBack": "مرحباً بعودتك",
+  "dailyQuota": "الحصة اليومية للاستخدام",
+  "quotaRemaining": "المتبقي",
+  "quotaUsed": "المستخدم",
+  "proMember": "عضو برو",
+  "freeMember": "عضو مجاني",
+  "upgradeToPro": "الترقية إلى برو",
+  "askQuestion": "طرح سؤال",
+  "myQuestions": "أسئلتي",
+  "reportError": "الإبلاغ عن خطأ",
+  "support": "الدعم",
+  "settings": "الإعدادات",
+  "logout": "تسجيل الخروج",
+  "logoutConfirm": "هل أنت متأكد من أنك تريد تسجيل الخروج؟",
+  "yes": "نعم",
+  "no": "لا",
+  "loading": "جاري التحميل...",
+  "errorLoadingData": "حدث خطأ أثناء تحميل البيانات",
+
+  "errorPhoneCheckFailed": "حدث خطأ أثناء التحقق من رقم الهاتف. يرجى المحاولة مرة أخرى.",
+  "errorPhoneNotRegistered": "رقم الهاتف هذا غير مسجل. يرجى التسجيل أولاً.",
+  "errorEmailNotRegistered": "عنوان البريد الإلكتروني هذا غير مسجل. يرجى التسجيل أولاً.",
+  "errorEmailAlreadyRegistered": "عنوان البريد الإلكتروني هذا مسجل بالفعل. يرجى تسجيل الدخول.",
+  "errorPhoneAlreadyRegistered": "رقم الهاتف هذا مسجل بالفعل. يرجى تسجيل الدخول.",
+  "errorCodeNotSent": "تعذر إرسال الرمز: {error}",
+  "@errorCodeNotSent": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorEmailEmpty": "لا يمكن أن يكون عنوان البريد الإلكتروني فارغاً",
+  "errorRegistrationIncomplete": "اكتمل التسجيل ولكن تعذر حفظ بعض المعلومات: {error}",
+  "@errorRegistrationIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successLogin": "تم تسجيل الدخول بنجاح!",
+  "errorPurchaseUnavailable": "الشراء غير متاح حالياً",
+  "errorGeneric": "خطأ: {error}",
+  "@errorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLogoutFailed": "حدث خطأ أثناء تسجيل الخروج: {error}",
+  "@errorLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeToProMarket": "انتقل إلى صفحة السوق للعضوية برو",
+  "profileEditComingSoon": "تعديل الملف الشخصي قريباً",
+  "notificationSettingsComingSoon": "إعدادات الإشعارات قريباً",
+  "securitySettingsComingSoon": "إعدادات الأمان قريباً",
+  "restorePurchases": "استعادة المشتريات",
+  "sendCreditToFriend": "ميزة إرسال الرصيد للصديق قريباً",
+  "sendCredit": "إرسال الرصيد",
+  "buy": "شراء",
+  "ok": "موافق",
+  "congratulations": "تهانينا!",
+  "creditsAddedToAccount": "تمت إضافة {credits} رصيد إلى حسابك",
+  "@creditsAddedToAccount": {
+    "placeholders": {
+      "credits": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "إعادة المحاولة",
+  "detailedStatsComingSoon": "إحصائيات الاستخدام التفصيلية قريباً",
+  "proMembershipComingSoon": "العضوية برو قريباً",
+  "retentionDetailsComingSoon": "تفاصيل الاحتفاظ قريباً",
+  "productivityDetailsComingSoon": "تفاصيل الإنتاجية قريباً",
+  "opening": "فتح {title}...",
+  "@opening": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingCredits": "الرصيد المتبقي",
+  "scanQuestionNow": "امسح سؤالاً الآن",
+  "dailyQuestionGoal": "هدف السؤال اليومي: {used}/{total}",
+  "@dailyQuestionGoal": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayUsage": "استخدام اليوم",
+  "retention": "الاحتفاظ",
+  "productivity": "الإنتاجية",
+  "dailyGoal": "الهدف اليومي",
+  "clubs": "النوادي",
+  "market": "السوق",
+  "profile": "الملف الشخصي",
+  "home": "الرئيسية",
+  "bahamutWorld": "عالم Bahاموت",
+  "todayWhichLesson": "ما الدرس الذي نتعامل معه اليوم؟",
+  "chatGreetingSubtitlePart1": "أرسل صورة لسؤالك",
+  "chatGreetingSubtitlePart2": "دعنا نحلها على الفور.",
+  "errorFileNotFound": "الملف المحدد غير موجود",
+  "bahamutMember": "عضو Bahاموت",
+  "proMembershipActive": "العضوية برو نشطة",
+  "freeMembership": "عضوية مجانية",
+  "upgrade": "ترقية",
+  "account": "الحساب",
+  "myPurchases": "مشترياتي",
+  "accountSettings": "إعدادات الحساب",
+  "editProfileInfo": "تعديل معلومات الملف الشخصي",
+  "notifications": "الإشعارات",
+  "security": "الأمان",
+  "restorePurchasesDescription": "إذا قمت بحذف التطبيق وإعادة تثبيته، اضغط على هذا الزر لاستعادة مشترياتك.",
+  "noPurchasesYet": "لا توجد مشتريات بعد",
+  "creditPackages": "باقات الرصيد",
+  "sendCreditToFriendTitle": "إرسال الرصيد للصديق",
+  "sendCreditToFriendDescription": "أرسل الرصيد لصديقك",
+  "sendCreditToFriendSubtitle": "اهدِ الرصيد لأحبائك",
+  "purchasesRestored": "تمت استعادة المشتريات",
+  "solveQuestion": "حل السؤال",
+  "chatGreeting": "مرحباً! 👋",
+  "chatGreetingSubtitle": "أرسل صورة لسؤالك،\nسأشرح لك الحل",
+  "receivingQuestion": "جاري استلام سؤالك...",
+  "solvingQuestion": "جاري حل سؤالك...",
+  "errorFileNotFound": "الملف المحدد غير موجود",
+  "errorPhotoSelectionFailed": "حدث خطأ أثناء اختيار الصورة: {error}",
+  "@errorPhotoSelectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "photoInputPlaceholder": "استخدم الأزرار أعلاه لإرسال صورة",
+  "selectFromGallery": "اختر من المعرض",
+  "takePhoto": "التقاط صورة",
+  "errorConnectionFailed": "خطأ في الاتصال. يرجى التحقق من اتصالك بالإنترنت.",
+  "errorTimeout": "انتهت مهلة الانتظار. يرجى المحاولة مرة أخرى.",
+  "errorFunctionNotFound": "الوظيفة غير موجودة. يرجى المحاولة مرة أخرى لاحقاً.",
+  "errorSolvingQuestion": "حدث خطأ أثناء حل السؤال",
+  "photoSelected": "تم اختيار الصورة",
+  "pressSendToSend": "اضغط على زر الإرسال للإرسال",
+  "cropPhoto": "قص الصورة",
+  "errorReportSuccess": "تم إرسال تقرير الخطأ. شكراً لك!",
+  "errorReportFailed": "فشل إرسال تقرير الخطأ",
+  "aiWarningMessage": "قد يخطئ Bahاموت، يرجى التحقق من الإجابات.",
+  "giftNote": "هذه الحزمة للهدايا فقط. لا يمكن للمشتري استخدامها.",
+  "giftNoteShort": "هدية فقط",
+  "language": "اللغة",
+  "theme": "المظهر",
+  "accountInfo": "معلومات الحساب",
+  "accountInfoSubtitle": "تحقق من هاتفك وعنوان بريدك الإلكتروني",
+  "privacy": "الخصوصية",
+  "termsOfService": "شروط الخدمة",
+  "faq": "الأسئلة الشائعة",
+  "changeName": "تغيير الاسم",
+  "newName": "الاسم الجديد",
+  "save": "حفظ",
+  "selectLanguage": "اختر اللغة",
+  "accountInformation": "معلومات الحساب",
+  "email": "البريد الإلكتروني",
+  "phone": "الهاتف",
+  "notSpecified": "غير محدد",
+  "verifyEmail": "التحقق من البريد الإلكتروني",
+  "close": "إغلاق",
+  "privacyPolicy": "سياسة الخصوصية",
+  "privacyPolicyText": "Bahاموت يقدر خصوصيتك. الصور التي ترسلها تُعالج فقط لحل الأسئلة ولا يتم مشاركتها مع أطراف ثالثة. جميع بياناتك مخزنة بأمان.",
+  "privacyPolicyComingSoon": "سيتم إضافة سياسة الخصوصية التفصيلية قريباً.",
+  "termsOfServiceText": "باستخدام Bahاموت، أنت توافق على هذه الشروط. التطبيق للأغراض التعليمية ومصمم لمساعدتك في عملك الأكاديمي.",
+  "termsOfServiceComingSoon": "سيتم إضافة شروط الخدمة التفصيلية قريباً.",
+  "themeSettingsComingSoon": "سيتم إضافة إعدادات المظهر قريباً",
+  "emailVerificationComingSoon": "ميزة التحقق من البريد الإلكتروني قريباً",
+  "welcomeGreeting": "مرحباً،",
+  "premium": "بريميوم",
+  "seeAll": "عرض الكل",
+  "gift": "هدية",
+  "giftNow": "إهداء الآن",
+  "giftDescription": "شارك التعليم واحتفل بالنجاح!",
+  "giftSubtitle": "أرسل هدية على الفور حتى يتمكن أصدقاؤك من حل الأسئلة التي علقوا فيها.",
+  "recentActivities": "الأنشطة الأخيرة",
+  "noActivitiesYet": "لا توجد أنشطة بعد",
+  "dailyProgress": "التقدم اليومي",
+  "today": "اليوم",
+  "goal": "الهدف",
+  "solved": "تم الحل",
+  "remaining": "المتبقي",
+  "questions": "الأسئلة",
+  "personal": "شخصي:",
+  "giftLabel": "هدية:",
+  "totalQuestions": "المجموع: {count} سؤال",
+  "@totalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openCameraAndScan": "افتح الكاميرا وامسح سؤالك",
+  "giftDialogTitle": "هدية",
+  "giftDialogDescription": "أدخل رقم هاتف صديقك أو معرفه واختر حزمة هدية",
+  "id": "المعرف",
+  "selectPackage": "اختر الحزمة",
+  "enterPhoneOrId": "أدخل رقم الهاتف أو المعرف",
+  "userNotFound": "رقم الهاتف/المعرف هذا غير مسجل",
+  "confirm": "تأكيد",
+  "confirmGiftMessage": "هل أنت متأكد من أنك تريد إهداء \"{product}\" إلى \"{name}\" برقم الهاتف/المعرف \"{identifier}\"؟",
+  "@confirmGiftMessage": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "yesGift": "نعم، إهداء",
+  "user": "المستخدم",
+  "level": "المستوى",
+  "todayQuestionsProgress": "طرحت {used} سؤالاً اليوم. يمكنك طرح {remaining} أسئلة أخرى للوصول إلى هدفك.",
+  "@todayQuestionsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalReached": "طرحت {used} سؤالاً اليوم. لقد وصلت إلى هدفك اليومي! 🎉",
+  "@todayGoalReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedQuestionsPro": "يمكنك طرح أسئلة غير محدودة بفضل عضوية برو",
+  "quotaFullPro": "الحصة ممتلئة. يمكنك طرح أسئلة غير محدودة مع عضوية برو.",
+  "noGiftPackagesAvailable": "لا توجد باقات هدايا متاحة بعد",
+  "userNotFoundByPhone": "لم يتم العثور على مستخدم مسجل برقم الهاتف هذا",
+  "userNotFoundById": "لم يتم العثور على مستخدم مسجل بهذا المعرف",
+  "noProductsAvailable": "لا توجد منتجات متاحة في الوقت الحالي",
+  "mostPopular": "الأكثر شعبية",
+  "bestValue": "أفضل قيمة",
+  "mostCredits": "أكبر رصيد",
+  "dailyLimitQuestions": "الحد اليومي: {limit} سؤال",
+  "@dailyLimitQuestions": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "priority": "الأولوية",
+  "errorProductInfoFailed": "تعذر تحميل معلومات المنتج. يرجى المحاولة مرة أخرى.",
+  "productPurchased": "تم شراء {productName}!",
+  "@productPurchased": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "creditsAdded": "تمت إضافة +{amount} رصيد",
+  "@creditsAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "friendPhoneNumber": "رقم هاتف الصديق",
+  "friendId": "معرف الصديق",
+  "userIdHint": "معرف المستخدم",
+  "phoneNumberRequired": "يرجى إدخال رقم الهاتف",
+  "idRequired": "يرجى إدخال المعرف",
+  "credits": "رصيد",
+  "photoQualityWarning": "يرجى التأكد من أن الصورة واضحة والنص قابل للقراءة قبل الإرسال.",
+  "deleteAccount": "حذف حسابي",
+  "deleteAccountTitle": "نأمل ألا تكون هنا لحذف حسابك 😔",
+  "deleteAccountMessage": "إذا كان لديك أي مشاكل، يمكنك إرسال طلب دعم من داخل التطبيق أو إرسال بريد إلكتروني إلينا على huseyinnkc@gmail.com.",
+  "deleteAccountConfirm": "هل أنت متأكد من أنك تريد حذف حسابك؟",
+  "deleteAccountCancel": "إلغاء",
+  "deleteAccountConfirmButton": "نعم، احذف حسابي",
+  "deleteAccountSuccess": "تم حذف حسابك. نود أن نراك مرة أخرى.",
+  "deleteAccountError": "حدث خطأ أثناء حذف الحساب",
+  "deleteAccountNoSession": "لم يتم العثور على جلسة المستخدم. يرجى تسجيل الدخول مرة أخرى.",
+  "copiedToClipboard": "تم النسخ إلى الحافظة",
+  "referralId": "معرف الإحالة",
+  "referralIdHint": "أدخل معرف صديقك",
+  "referralIdInfo": "إذا أدخلت معرف إحالة، سيحصل صديقك على رصيدين!",
+  "welcomeTitle": "مرحباً!",
+  "welcomeMessage": "شكراً لانضمامك إلى عائلة Bahamut!",
+  "deleteAccountCountdown": "انتظر",
+  "termsAcceptancePrefix": "لقد قرأت وأوافق على سياسة الخصوصية وشروط الخدمة.",
+  "and": "و",
+  "privacyPolicyAndTerms": "سياسة الخصوصية وشروط الخدمة",
+  "signInWithGoogle": "تسجيل الدخول باستخدام Google",
+  "signUpWithGoogle": "التسجيل باستخدام Google",
+  "termsAcceptanceForRegister": "لقد قرأت وأوافق على سياسة الخصوصية وشروط الخدمة.",
+  "notRegistered": "ليس لديك حساب؟",
+  "optional": "اختياري",
+  "accountNotFound": "لم يتم العثور على الحساب. يرجى التسجيل أولاً.",
+  "themeDark": "داكن",
+  "themeLight": "فاتح",
+  "themeSystem": "النظام",
+  "themeUpdated": "تم تحديث المظهر",
+  "deleteAccountWarning": "لا يمكن التراجع عن هذا الإجراء",
+  "noCreditsTitle": "No Credits",
+  "noCreditsMessage": "You do not have credits to solve questions. Please purchase credits from the market.",
+  "goToMarket": "Go to Market"
+}

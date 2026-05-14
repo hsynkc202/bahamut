@@ -1,0 +1,408 @@
+﻿{
+  "@@locale": "id",
+  "appTitle": "Bahamut",
+  "tagline": "Solusi cerdas",
+
+  "registerAppBarTitle": "Daftar",
+  "registerTitle": "Buat akun",
+  "registerSubtitle": "Bergabunglah dengan Bahamut dan selesaikan pertanyaanmu",
+
+  "fullNameLabel": "Nama lengkap",
+  "fullNameHint": "Nama dan nama belakang",
+  "emailLabel": "Alamat email",
+  "emailHint": "contoh@domain.com",
+  "phoneLabel": "Nomor telepon",
+  "phoneHint": "5XX XXX XX XX",
+  "passwordLabel": "Kata sandi",
+  "passwordHint": "Masukkan kata sandi",
+  "confirmPasswordLabel": "Konfirmasi kata sandi",
+  "confirmPasswordHint": "Masukkan ulang kata sandi",
+
+  "registerButton": "Daftar",
+  "or": "atau",
+
+  "loginTitle": "Selamat Datang",
+  "loginSubtitle": "Masuk ke Bahamut",
+  "loginAppBarTitle": "Masuk",
+  "notRegistered": "Belum terdaftar?",
+  "registerLink": "Daftar",
+  "alreadyRegistered": "Sudah terdaftar?",
+  "loginWithEmail": "Masuk dengan email",
+  "loginWithPhone": "Masuk dengan telepon",
+  "phoneLoginTitle": "Masuk dengan telepon",
+  "phoneLoginSubtitle": "Masukkan kode yang dikirim ke telepon Anda",
+
+  "emailLoginTitle": "Masuk dengan email",
+  "emailOnlyLabel": "Email",
+  "cancel": "Batal",
+  "signIn": "Masuk",
+
+  "searchCountry": "Cari negara...",
+
+  "snackRegisterStarting": "Memulai pendaftaran...",
+  "snackPhone": "Telepon",
+  "snackSigningIn": "Sedang masuk...",
+  "snackEmail": "Email",
+
+  "validationFullNameRequired": "Nama lengkap wajib diisi",
+  "validationEmailRequired": "Email wajib diisi",
+  "validationEmailInvalid": "Masukkan email yang valid",
+  "validationPhoneRequired": "Nomor telepon wajib diisi",
+  "validationPasswordRequired": "Kata sandi wajib diisi",
+  "validationPasswordMin": "Kata sandi minimal 6 karakter",
+  "validationConfirmPasswordRequired": "Konfirmasi kata sandi wajib diisi",
+  "validationPasswordMismatch": "Kata sandi tidak cocok",
+
+  "sendCode": "Kirim kode",
+  "phoneVerificationTitle": "Verifikasi Telepon",
+  "phoneVerificationMessage": "Masukkan kode verifikasi yang dikirim ke {phoneNumber}:",
+  "@phoneVerificationMessage": {
+    "placeholders": {
+      "phoneNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "newCodeSent": "Kode baru dikirim",
+  "resendCode": "Kirim ulang kode",
+  "sendingCode": "Mengirim...",
+  "verify": "Verifikasi",
+  "otpError": "Kode verifikasi salah",
+  "otpExpired": "Kode verifikasi kedaluwarsa. Silakan minta kode baru.",
+  "otpInvalid": "Kode verifikasi tidak valid",
+  "enter6DigitCode": "Silakan masukkan kode 6 digit",
+
+  "dashboardTitle": "Dasbor",
+  "welcomeBack": "Selamat datang kembali",
+  "dailyQuota": "Kuota penggunaan harian",
+  "quotaRemaining": "Tersisa",
+  "quotaUsed": "Digunakan",
+  "proMember": "Anggota Pro",
+  "freeMember": "Anggota Gratis",
+  "upgradeToPro": "Tingkatkan ke Pro",
+  "askQuestion": "Ajukan pertanyaan",
+  "myQuestions": "Pertanyaan saya",
+  "reportError": "Laporkan kesalahan",
+  "support": "Dukungan",
+  "settings": "Pengaturan",
+  "logout": "Keluar",
+  "logoutConfirm": "Apakah Anda yakin ingin keluar?",
+  "yes": "Ya",
+  "no": "Tidak",
+  "loading": "Memuat...",
+  "errorLoadingData": "Terjadi kesalahan saat memuat data",
+
+  "errorPhoneCheckFailed": "Terjadi kesalahan saat memeriksa nomor telepon. Silakan coba lagi.",
+  "errorPhoneNotRegistered": "Nomor telepon ini tidak terdaftar. Silakan daftar terlebih dahulu.",
+  "errorEmailNotRegistered": "Alamat email ini tidak terdaftar. Silakan daftar terlebih dahulu.",
+  "errorEmailAlreadyRegistered": "Alamat email ini sudah terdaftar. Silakan masuk.",
+  "errorPhoneAlreadyRegistered": "Nomor telepon ini sudah terdaftar. Silakan masuk.",
+  "errorCodeNotSent": "Kode tidak dapat dikirim: {error}",
+  "@errorCodeNotSent": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorEmailEmpty": "Alamat email tidak boleh kosong",
+  "errorRegistrationIncomplete": "Pendaftaran selesai tetapi beberapa informasi tidak dapat disimpan: {error}",
+  "@errorRegistrationIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successLogin": "Login berhasil!",
+  "errorPurchaseUnavailable": "Pembelian saat ini tidak tersedia",
+  "errorGeneric": "Kesalahan: {error}",
+  "@errorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLogoutFailed": "Terjadi kesalahan saat keluar: {error}",
+  "@errorLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeToProMarket": "Buka halaman Pasar untuk keanggotaan Pro",
+  "profileEditComingSoon": "Pengeditan profil segera hadir",
+  "notificationSettingsComingSoon": "Pengaturan notifikasi segera hadir",
+  "securitySettingsComingSoon": "Pengaturan keamanan segera hadir",
+  "restorePurchases": "Pulihkan pembelian",
+  "sendCreditToFriend": "Fitur kirim kredit ke teman segera hadir",
+  "sendCredit": "Kirim kredit",
+  "buy": "Beli",
+  "ok": "OK",
+  "congratulations": "Selamat!",
+  "creditsAddedToAccount": "{credits} Kredit ditambahkan ke akun Anda",
+  "@creditsAddedToAccount": {
+    "placeholders": {
+      "credits": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "Coba lagi",
+  "detailedStatsComingSoon": "Statistik penggunaan detail segera hadir",
+  "proMembershipComingSoon": "Keanggotaan Pro segera hadir",
+  "retentionDetailsComingSoon": "Detail retensi segera hadir",
+  "productivityDetailsComingSoon": "Detail produktivitas segera hadir",
+  "opening": "Membuka {title}...",
+  "@opening": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingCredits": "Kredit tersisa",
+  "scanQuestionNow": "Pindai pertanyaan sekarang",
+  "dailyQuestionGoal": "Target 2 pertanyaan harian: {used}/{total}",
+  "@dailyQuestionGoal": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayUsage": "Penggunaan hari ini",
+  "retention": "Retensi",
+  "productivity": "Produktivitas",
+  "dailyGoal": "Target harian",
+  "clubs": "Klub",
+  "market": "Pasar",
+  "profile": "Profil",
+  "home": "Beranda",
+  "bahamutWorld": "Dunia Bahamut",
+  "todayWhichLesson": "Pelajaran apa yang kita selesaikan hari ini?",
+  "chatGreetingSubtitlePart1": "Kirim foto pertanyaan Anda",
+  "chatGreetingSubtitlePart2": "mari kita selesaikan sekarang.",
+  "errorFileNotFound": "File yang dipilih tidak ditemukan",
+  "bahamutMember": "Anggota Bahamut",
+  "proMembershipActive": "Keanggotaan Pro aktif",
+  "freeMembership": "Keanggotaan gratis",
+  "upgrade": "Tingkatkan",
+  "account": "Akun",
+  "myPurchases": "Pembelian saya",
+  "accountSettings": "Pengaturan akun",
+  "editProfileInfo": "Edit informasi profil",
+  "notifications": "Notifikasi",
+  "security": "Keamanan",
+  "restorePurchasesDescription": "Jika Anda telah menghapus dan menginstal ulang aplikasi, tekan tombol ini untuk memulihkan pembelian Anda.",
+  "noPurchasesYet": "Belum ada pembelian",
+  "creditPackages": "Paket kredit",
+  "sendCreditToFriendTitle": "Kirim kredit ke teman",
+  "sendCreditToFriendDescription": "Kirim kredit ke teman Anda",
+  "sendCreditToFriendSubtitle": "Berikan kredit kepada orang terkasih",
+  "purchasesRestored": "Pembelian dipulihkan",
+  "solveQuestion": "Selesaikan pertanyaan",
+  "chatGreeting": "Halo! 👋",
+  "chatGreetingSubtitle": "Kirim foto pertanyaan Anda,\nsaya akan menjelaskan solusinya",
+  "receivingQuestion": "Menerima pertanyaan Anda...",
+  "solvingQuestion": "Menyelesaikan pertanyaan Anda...",
+  "errorFileNotFound": "File yang dipilih tidak ditemukan",
+  "errorPhotoSelectionFailed": "Kesalahan saat memilih foto: {error}",
+  "@errorPhotoSelectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "photoInputPlaceholder": "Gunakan tombol di atas untuk mengirim foto",
+  "selectFromGallery": "Pilih dari galeri",
+  "takePhoto": "Ambil foto",
+  "errorConnectionFailed": "Kesalahan koneksi. Silakan periksa koneksi internet Anda.",
+  "errorTimeout": "Waktu habis. Silakan coba lagi.",
+  "errorFunctionNotFound": "Fungsi tidak ditemukan. Silakan coba lagi nanti.",
+  "errorSolvingQuestion": "Terjadi kesalahan saat menyelesaikan pertanyaan",
+  "photoSelected": "Foto dipilih",
+  "pressSendToSend": "Tekan tombol kirim untuk mengirim",
+  "cropPhoto": "Potong foto",
+  "errorReportSuccess": "Laporan kesalahan terkirim. Terima kasih!",
+  "errorReportFailed": "Gagal mengirim laporan kesalahan",
+  "aiWarningMessage": "Bahamut mungkin membuat kesalahan, harap periksa jawabannya.",
+  "giftNote": "Paket ini hanya untuk hadiah. Pembeli tidak dapat menggunakannya.",
+  "giftNoteShort": "Hanya hadiah",
+  "language": "Bahasa",
+  "theme": "Tema",
+  "accountInfo": "Informasi Akun",
+  "accountInfoSubtitle": "Verifikasi nomor telepon dan alamat email Anda",
+  "privacy": "Privasi",
+  "termsOfService": "Syarat Layanan",
+  "faq": "Pertanyaan yang Sering Diajukan",
+  "changeName": "Ubah Nama",
+  "newName": "Nama baru",
+  "save": "Simpan",
+  "selectLanguage": "Pilih Bahasa",
+  "accountInformation": "Informasi Akun",
+  "email": "Email",
+  "phone": "Telepon",
+  "notSpecified": "Tidak ditentukan",
+  "verifyEmail": "Verifikasi Email",
+  "close": "Tutup",
+  "privacyPolicy": "Kebijakan Privasi",
+  "privacyPolicyText": "Bahamut menghargai privasi Anda. Gambar yang Anda kirim hanya diproses untuk menyelesaikan pertanyaan dan tidak pernah dibagikan dengan pihak ketiga. Semua data Anda disimpan dengan aman.",
+  "privacyPolicyComingSoon": "Kebijakan privasi terperinci akan segera ditambahkan.",
+  "termsOfServiceText": "Dengan menggunakan Bahamut, Anda menyetujui syarat-syarat ini. Aplikasi ini untuk tujuan pendidikan dan dirancang untuk membantu pekerjaan akademis Anda.",
+  "termsOfServiceComingSoon": "Syarat layanan terperinci akan segera ditambahkan.",
+  "themeSettingsComingSoon": "Pengaturan tema akan segera ditambahkan",
+  "emailVerificationComingSoon": "Fitur verifikasi email akan segera ditambahkan",
+  "welcomeGreeting": "SELAMAT DATANG,",
+  "premium": "PREMIUM",
+  "seeAll": "Lihat semua",
+  "gift": "Hadiah",
+  "giftNow": "Berikan hadiah sekarang",
+  "giftDescription": "Bagikan pendidikan, rayakan kesuksesan!",
+  "giftSubtitle": "Kirim hadiah segera agar teman Anda dapat menyelesaikan pertanyaan yang mereka hadapi.",
+  "recentActivities": "Aktivitas terbaru",
+  "noActivitiesYet": "Belum ada aktivitas",
+  "dailyProgress": "Kemajuan harian",
+  "today": "Hari ini",
+  "goal": "Tujuan",
+  "solved": "Terselesaikan",
+  "remaining": "Tersisa",
+  "questions": "Pertanyaan",
+  "personal": "Pribadi:",
+  "giftLabel": "Hadiah:",
+  "totalQuestions": "Total: {count} pertanyaan",
+  "@totalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openCameraAndScan": "Buka kamera Anda dan pindai pertanyaan Anda",
+  "giftDialogTitle": "Hadiah",
+  "giftDialogDescription": "Masukkan nomor telepon atau ID teman Anda dan pilih paket hadiah",
+  "id": "ID",
+  "selectPackage": "Pilih paket",
+  "enterPhoneOrId": "Masukkan nomor telepon atau ID",
+  "userNotFound": "Nomor telepon/ID ini tidak terdaftar",
+  "confirm": "Konfirmasi",
+  "confirmGiftMessage": "Apakah Anda yakin ingin memberikan \"{product}\" kepada \"{name}\" dengan nomor telepon/ID \"{identifier}\"?",
+  "@confirmGiftMessage": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "yesGift": "Ya, berikan",
+  "user": "Pengguna",
+  "level": "Level",
+  "todayQuestionsProgress": "Anda mengajukan {used} pertanyaan hari ini. Anda dapat mengajukan {remaining} pertanyaan lagi untuk mencapai tujuan Anda.",
+  "@todayQuestionsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalReached": "Anda mengajukan {used} pertanyaan hari ini. Anda telah mencapai tujuan harian Anda! 🎉",
+  "@todayGoalReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedQuestionsPro": "Anda dapat mengajukan pertanyaan tanpa batas berkat keanggotaan Pro Anda",
+  "quotaFullPro": "Kuota penuh. Anda dapat mengajukan pertanyaan tanpa batas dengan keanggotaan Pro.",
+  "noGiftPackagesAvailable": "Belum ada paket hadiah tersedia",
+  "userNotFoundByPhone": "Tidak ada pengguna yang ditemukan terdaftar dengan nomor telepon ini",
+  "userNotFoundById": "Tidak ada pengguna yang ditemukan terdaftar dengan ID ini",
+  "noProductsAvailable": "Tidak ada produk yang tersedia saat ini",
+  "mostPopular": "Paling populer",
+  "bestValue": "Nilai terbaik",
+  "mostCredits": "Paling banyak kredit",
+  "dailyLimitQuestions": "Batas harian: {limit} pertanyaan",
+  "@dailyLimitQuestions": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "priority": "Prioritas",
+  "errorProductInfoFailed": "Informasi produk tidak dapat dimuat. Silakan coba lagi.",
+  "productPurchased": "{productName} dibeli!",
+  "@productPurchased": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "creditsAdded": "+{amount} kredit ditambahkan",
+  "@creditsAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "friendPhoneNumber": "Nomor telepon teman",
+  "friendId": "ID teman",
+  "userIdHint": "ID pengguna",
+  "phoneNumberRequired": "Silakan masukkan nomor telepon",
+  "idRequired": "Silakan masukkan ID",
+  "credits": "kredit",
+  "photoQualityWarning": "Pastikan foto jelas dan teks dapat dibaca sebelum mengirim.",
+  "deleteAccount": "Hapus Akun Saya",
+  "deleteAccountTitle": "Kami harap Anda tidak di sini untuk menghapus akun Anda 😔",
+  "deleteAccountMessage": "Jika Anda memiliki masalah, Anda dapat mengirim permintaan dukungan dari dalam aplikasi atau mengirim email kepada kami di huseyinnkc@gmail.com.",
+  "deleteAccountConfirm": "Apakah Anda yakin ingin menghapus akun Anda?",
+  "deleteAccountCancel": "Batal",
+  "deleteAccountConfirmButton": "Ya, hapus akun saya",
+  "deleteAccountSuccess": "Akun Anda telah dihapus. Kami ingin melihat Anda lagi.",
+  "deleteAccountError": "Terjadi kesalahan saat menghapus akun",
+  "deleteAccountNoSession": "Sesi pengguna tidak ditemukan. Silakan masuk lagi.",
+  "copiedToClipboard": "Disalin ke clipboard",
+  "referralId": "ID Referral",
+  "referralIdHint": "Masukkan ID teman Anda",
+  "referralIdInfo": "Jika Anda memasukkan ID referral, teman Anda akan mendapatkan 2 kredit!",
+  "welcomeTitle": "Selamat Datang!",
+  "welcomeMessage": "Terima kasih telah bergabung dengan keluarga Bahamut!",
+  "deleteAccountCountdown": "Tunggu",
+  "termsAcceptancePrefix": "Saya telah membaca dan menyetujui Kebijakan Privasi dan Ketentuan Layanan.",
+  "and": "dan",
+  "privacyPolicyAndTerms": "Kebijakan Privasi dan Ketentuan Layanan",
+  "signInWithGoogle": "Masuk dengan Google",
+  "signUpWithGoogle": "Daftar dengan Google",
+  "termsAcceptanceForRegister": "Saya telah membaca dan menyetujui Kebijakan Privasi dan Ketentuan Layanan.",
+  "notRegistered": "Tidak punya akun?",
+  "optional": "Opsional",
+  "accountNotFound": "Akun tidak ditemukan. Silakan daftar terlebih dahulu.",
+  "themeDark": "Gelap",
+  "themeLight": "Terang",
+  "themeSystem": "Sistem",
+  "themeUpdated": "Tema diperbarui",
+  "deleteAccountWarning": "Tindakan ini tidak dapat dibatalkan",
+  "noCreditsTitle": "No Credits",
+  "noCreditsMessage": "You do not have credits to solve questions. Please purchase credits from the market.",
+  "goToMarket": "Go to Market"
+}
+
+

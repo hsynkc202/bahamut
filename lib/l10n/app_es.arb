@@ -1,0 +1,408 @@
+﻿{
+  "@@locale": "es",
+  "appTitle": "Bahamut",
+  "tagline": "Soluciones inteligentes",
+
+  "registerAppBarTitle": "Registrarse",
+  "registerTitle": "Crear cuenta",
+  "registerSubtitle": "Únete a Bahamut y resuelve tus preguntas",
+
+  "fullNameLabel": "Nombre completo",
+  "fullNameHint": "Tu nombre y apellido",
+  "emailLabel": "Correo electrónico",
+  "emailHint": "ejemplo@dominio.com",
+  "phoneLabel": "Número de teléfono",
+  "phoneHint": "5XX XXX XX XX",
+  "passwordLabel": "Contraseña",
+  "passwordHint": "Introduce tu contraseña",
+  "confirmPasswordLabel": "Confirmar contraseña",
+  "confirmPasswordHint": "Vuelve a escribir tu contraseña",
+
+  "registerButton": "Registrarse",
+  "or": "o",
+
+  "loginTitle": "Bienvenido",
+  "loginSubtitle": "Inicia sesión en Bahamut",
+  "loginAppBarTitle": "Iniciar sesión",
+  "notRegistered": "¿No estás registrado?",
+  "registerLink": "Registrarse",
+  "alreadyRegistered": "¿Ya estás registrado?",
+  "loginWithEmail": "Iniciar sesión con correo",
+  "loginWithPhone": "Iniciar sesión con teléfono",
+  "phoneLoginTitle": "Iniciar sesión con teléfono",
+  "phoneLoginSubtitle": "Introduce el código enviado a tu teléfono",
+
+  "emailLoginTitle": "Iniciar sesión con correo",
+  "emailOnlyLabel": "Correo",
+  "cancel": "Cancelar",
+  "signIn": "Iniciar sesión",
+
+  "searchCountry": "Buscar país...",
+
+  "snackRegisterStarting": "Iniciando registro...",
+  "snackPhone": "Teléfono",
+  "snackSigningIn": "Iniciando sesión...",
+  "snackEmail": "Correo",
+
+  "validationFullNameRequired": "El nombre completo es obligatorio",
+  "validationEmailRequired": "El correo es obligatorio",
+  "validationEmailInvalid": "Introduce un correo válido",
+  "validationPhoneRequired": "El teléfono es obligatorio",
+  "validationPasswordRequired": "La contraseña es obligatoria",
+  "validationPasswordMin": "La contraseña debe tener al menos 6 caracteres",
+  "validationConfirmPasswordRequired": "Confirma tu contraseña",
+  "validationPasswordMismatch": "Las contraseñas no coinciden",
+
+  "sendCode": "Enviar código",
+  "phoneVerificationTitle": "Verificación de teléfono",
+  "phoneVerificationMessage": "Introduce el código de verificación enviado a {phoneNumber}:",
+  "@phoneVerificationMessage": {
+    "placeholders": {
+      "phoneNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "newCodeSent": "Nuevo código enviado",
+  "resendCode": "Reenviar código",
+  "sendingCode": "Enviando...",
+  "verify": "Verificar",
+  "otpError": "El código de verificación es incorrecto",
+  "otpExpired": "El código de verificación ha expirado. Solicita un nuevo código.",
+  "otpInvalid": "Código de verificación inválido",
+  "enter6DigitCode": "Por favor, introduce el código de 6 dígitos",
+
+  "dashboardTitle": "Panel",
+  "welcomeBack": "Bienvenido de nuevo",
+  "dailyQuota": "Cuota de uso diaria",
+  "quotaRemaining": "Restante",
+  "quotaUsed": "Usado",
+  "proMember": "Miembro Pro",
+  "freeMember": "Miembro Gratuito",
+  "upgradeToPro": "Actualizar a Pro",
+  "askQuestion": "Hacer pregunta",
+  "myQuestions": "Mis preguntas",
+  "reportError": "Reportar error",
+  "support": "Soporte",
+  "settings": "Configuración",
+  "logout": "Cerrar sesión",
+  "logoutConfirm": "¿Estás seguro de que quieres cerrar sesión?",
+  "yes": "Sí",
+  "no": "No",
+  "loading": "Cargando...",
+  "errorLoadingData": "Ocurrió un error al cargar los datos",
+
+  "errorPhoneCheckFailed": "Ocurrió un error al verificar el número de teléfono. Por favor, inténtalo de nuevo.",
+  "errorPhoneNotRegistered": "Este número de teléfono no está registrado. Por favor, regístrate primero.",
+  "errorEmailNotRegistered": "Esta dirección de correo no está registrada. Por favor, regístrate primero.",
+  "errorEmailAlreadyRegistered": "Esta dirección de correo ya está registrada. Por favor, inicia sesión.",
+  "errorPhoneAlreadyRegistered": "Este número de teléfono ya está registrado. Por favor, inicia sesión.",
+  "errorCodeNotSent": "No se pudo enviar el código: {error}",
+  "@errorCodeNotSent": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorEmailEmpty": "La dirección de correo no puede estar vacía",
+  "errorRegistrationIncomplete": "Registro completado pero no se pudieron guardar algunos datos: {error}",
+  "@errorRegistrationIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "successLogin": "¡Inicio de sesión exitoso!",
+  "errorPurchaseUnavailable": "La compra no está disponible en este momento",
+  "errorGeneric": "Error: {error}",
+  "@errorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLogoutFailed": "Ocurrió un error al cerrar sesión: {error}",
+  "@errorLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeToProMarket": "Ve a la página de Mercado para membresía Pro",
+  "profileEditComingSoon": "Edición de perfil próximamente",
+  "notificationSettingsComingSoon": "Configuración de notificaciones próximamente",
+  "securitySettingsComingSoon": "Configuración de seguridad próximamente",
+  "restorePurchases": "Restaurar compras",
+  "sendCreditToFriend": "Función de enviar crédito a amigo próximamente",
+  "sendCredit": "Enviar crédito",
+  "buy": "Comprar",
+  "ok": "OK",
+  "congratulations": "¡Felicidades!",
+  "creditsAddedToAccount": "{credits} Créditos agregados a tu cuenta",
+  "@creditsAddedToAccount": {
+    "placeholders": {
+      "credits": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "Reintentar",
+  "detailedStatsComingSoon": "Estadísticas de uso detalladas próximamente",
+  "proMembershipComingSoon": "Membresía Pro próximamente",
+  "retentionDetailsComingSoon": "Detalles de retención próximamente",
+  "productivityDetailsComingSoon": "Detalles de productividad próximamente",
+  "opening": "Abriendo {title}...",
+  "@opening": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingCredits": "Créditos restantes",
+  "scanQuestionNow": "Escanear una pregunta ahora",
+  "dailyQuestionGoal": "Meta diaria de 2 preguntas: {used}/{total}",
+  "@dailyQuestionGoal": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayUsage": "Uso de hoy",
+  "retention": "Retención",
+  "productivity": "Productividad",
+  "dailyGoal": "Meta diaria",
+  "clubs": "Clubes",
+  "market": "Mercado",
+  "profile": "Perfil",
+  "home": "Inicio",
+  "bahamutWorld": "Mundo Bahamut",
+  "todayWhichLesson": "¿Qué lección abordamos hoy?",
+  "chatGreetingSubtitlePart1": "Envía una foto de tu pregunta",
+  "chatGreetingSubtitlePart2": "resolvámosla ahora mismo.",
+  "errorFileNotFound": "Archivo seleccionado no encontrado",
+  "bahamutMember": "Miembro de Bahamut",
+  "proMembershipActive": "Membresía Pro activa",
+  "freeMembership": "Membresía gratuita",
+  "upgrade": "Actualizar",
+  "account": "Cuenta",
+  "myPurchases": "Mis compras",
+  "accountSettings": "Configuración de cuenta",
+  "editProfileInfo": "Editar información del perfil",
+  "notifications": "Notificaciones",
+  "security": "Seguridad",
+  "restorePurchasesDescription": "Si has eliminado y reinstalado la aplicación, presiona este botón para restaurar tus compras.",
+  "noPurchasesYet": "Aún no hay compras",
+  "creditPackages": "Paquetes de crédito",
+  "sendCreditToFriendTitle": "Enviar crédito a amigo",
+  "sendCreditToFriendDescription": "Envía crédito a tu amigo",
+  "sendCreditToFriendSubtitle": "Regala créditos a tus seres queridos",
+  "purchasesRestored": "Compras restauradas",
+  "solveQuestion": "Resolver pregunta",
+  "chatGreeting": "¡Hola! 👋",
+  "chatGreetingSubtitle": "Envía una foto de tu pregunta,\nte explicaré la solución",
+  "receivingQuestion": "Recibiendo tu pregunta...",
+  "solvingQuestion": "Resolviendo tu pregunta...",
+  "errorFileNotFound": "Archivo seleccionado no encontrado",
+  "errorPhotoSelectionFailed": "Error al seleccionar foto: {error}",
+  "@errorPhotoSelectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "photoInputPlaceholder": "Usa los botones de arriba para enviar una foto",
+  "selectFromGallery": "Seleccionar de galería",
+  "takePhoto": "Tomar foto",
+  "errorConnectionFailed": "Error de conexión. Por favor, verifica tu conexión a internet.",
+  "errorTimeout": "Tiempo de espera agotado. Por favor, inténtalo de nuevo.",
+  "errorFunctionNotFound": "Función no encontrada. Por favor, inténtalo más tarde.",
+  "errorSolvingQuestion": "Ocurrió un error al resolver la pregunta",
+  "photoSelected": "Foto seleccionada",
+  "pressSendToSend": "Presiona el botón de enviar para enviar",
+  "cropPhoto": "Recortar foto",
+  "errorReportSuccess": "Reporte de error enviado. ¡Gracias!",
+  "errorReportFailed": "No se pudo enviar el reporte de error",
+  "aiWarningMessage": "Bahamut puede cometer errores, por favor verifica las respuestas.",
+  "giftNote": "Este paquete es solo para regalos. El comprador no puede usarlo.",
+  "giftNoteShort": "Solo regalo",
+  "language": "Idioma",
+  "theme": "Tema",
+  "accountInfo": "Información de cuenta",
+  "accountInfoSubtitle": "Verifica tu teléfono y dirección de correo electrónico",
+  "privacy": "Privacidad",
+  "termsOfService": "Términos de Servicio",
+  "faq": "Preguntas Frecuentes",
+  "changeName": "Cambiar Nombre",
+  "newName": "Nuevo nombre",
+  "save": "Guardar",
+  "selectLanguage": "Seleccionar Idioma",
+  "accountInformation": "Información de Cuenta",
+  "email": "Correo electrónico",
+  "phone": "Teléfono",
+  "notSpecified": "No especificado",
+  "verifyEmail": "Verificar Correo",
+  "close": "Cerrar",
+  "privacyPolicy": "Política de Privacidad",
+  "privacyPolicyText": "Bahamut valora tu privacidad. Las imágenes que envías se procesan solo para resolver preguntas y nunca se comparten con terceros. Todos tus datos se almacenan de forma segura.",
+  "privacyPolicyComingSoon": "La política de privacidad detallada se agregará pronto.",
+  "termsOfServiceText": "Al usar Bahamut, aceptas estos términos. La aplicación es para fines educativos y está diseñada para ayudar con tu trabajo académico.",
+  "termsOfServiceComingSoon": "Los términos de servicio detallados se agregarán pronto.",
+  "themeSettingsComingSoon": "La configuración del tema se agregará pronto",
+  "emailVerificationComingSoon": "La función de verificación de correo electrónico se agregará pronto",
+  "welcomeGreeting": "BIENVENIDO,",
+  "premium": "PREMIUM",
+  "seeAll": "Ver todo",
+  "gift": "Regalo",
+  "giftNow": "Regalar ahora",
+  "giftDescription": "¡Comparte educación, celebra el éxito!",
+  "giftSubtitle": "Envía un regalo de inmediato para que tus amigos puedan resolver las preguntas en las que están atascados.",
+  "recentActivities": "Actividades recientes",
+  "noActivitiesYet": "Aún no hay actividades",
+  "dailyProgress": "Progreso diario",
+  "today": "Hoy",
+  "goal": "Meta",
+  "solved": "Resuelto",
+  "remaining": "Restante",
+  "questions": "Preguntas",
+  "personal": "Personal:",
+  "giftLabel": "Regalo:",
+  "totalQuestions": "Total: {count} preguntas",
+  "@totalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openCameraAndScan": "Abre tu cámara y escanea tu pregunta",
+  "giftDialogTitle": "Regalo",
+  "giftDialogDescription": "Ingresa el número de teléfono o ID de tu amigo y selecciona un paquete de regalo",
+  "id": "ID",
+  "selectPackage": "Seleccionar paquete",
+  "enterPhoneOrId": "Ingresar número de teléfono o ID",
+  "userNotFound": "Este número de teléfono/ID no está registrado",
+  "confirm": "Confirmar",
+  "confirmGiftMessage": "¿Estás seguro de que quieres regalar \"{product}\" a \"{name}\" con número de teléfono/ID \"{identifier}\"?",
+  "@confirmGiftMessage": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "yesGift": "Sí, regalar",
+  "user": "Usuario",
+  "level": "Nivel",
+  "todayQuestionsProgress": "Hiciste {used} preguntas hoy. Puedes hacer {remaining} preguntas más para alcanzar tu meta.",
+  "@todayQuestionsProgress": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalReached": "Hiciste {used} preguntas hoy. ¡Has alcanzado tu meta diaria! 🎉",
+  "@todayGoalReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedQuestionsPro": "Puedes hacer preguntas ilimitadas gracias a tu membresía Pro",
+  "quotaFullPro": "La cuota está llena. Puedes hacer preguntas ilimitadas con membresía Pro.",
+  "noGiftPackagesAvailable": "Aún no hay paquetes de regalo disponibles",
+  "userNotFoundByPhone": "No se encontró ningún usuario registrado con este número de teléfono",
+  "userNotFoundById": "No se encontró ningún usuario registrado con esta ID",
+  "noProductsAvailable": "No hay productos disponibles en este momento",
+  "mostPopular": "Más popular",
+  "bestValue": "Mejor valor",
+  "mostCredits": "Más créditos",
+  "dailyLimitQuestions": "Límite diario: {limit} preguntas",
+  "@dailyLimitQuestions": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "priority": "Prioridad",
+  "errorProductInfoFailed": "No se pudieron cargar la información del producto. Por favor, inténtalo de nuevo.",
+  "productPurchased": "¡{productName} comprado!",
+  "@productPurchased": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "creditsAdded": "+{amount} créditos agregados",
+  "@creditsAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "friendPhoneNumber": "Número de teléfono del amigo",
+  "friendId": "ID del amigo",
+  "userIdHint": "ID de usuario",
+  "phoneNumberRequired": "Por favor, ingresa el número de teléfono",
+  "idRequired": "Por favor, ingresa la ID",
+  "credits": "créditos",
+  "photoQualityWarning": "Asegúrate de que la foto esté clara y el texto sea legible antes de enviar.",
+  "deleteAccount": "Eliminar Mi Cuenta",
+  "deleteAccountTitle": "Esperamos que no estés aquí para eliminar tu cuenta 😔",
+  "deleteAccountMessage": "Si tienes algún problema, puedes enviar una solicitud de soporte desde la aplicación o enviarnos un correo electrónico a huseyinnkc@gmail.com.",
+  "deleteAccountConfirm": "¿Estás seguro de que quieres eliminar tu cuenta?",
+  "deleteAccountCancel": "Cancelar",
+  "deleteAccountConfirmButton": "Sí, eliminar mi cuenta",
+  "deleteAccountSuccess": "Tu cuenta ha sido eliminada. Nos encantaría verte de nuevo.",
+  "deleteAccountError": "Ocurrió un error al eliminar la cuenta",
+  "deleteAccountNoSession": "Sesión de usuario no encontrada. Por favor, inicia sesión nuevamente.",
+  "copiedToClipboard": "Copiado al portapapeles",
+  "referralId": "ID de Referencia",
+  "referralIdHint": "Ingresa el ID de tu amigo",
+  "referralIdInfo": "¡Si ingresas un ID de referencia, tu amigo ganará 2 créditos!",
+  "welcomeTitle": "¡Bienvenido!",
+  "welcomeMessage": "¡Gracias por unirte a la familia Bahamut!",
+  "deleteAccountCountdown": "Espera",
+  "termsAcceptancePrefix": "He leído y acepto la Política de Privacidad y los Términos de Servicio.",
+  "and": "y",
+  "privacyPolicyAndTerms": "Política de Privacidad y Términos de Servicio",
+  "signInWithGoogle": "Iniciar sesión con Google",
+  "signUpWithGoogle": "Registrarse con Google",
+  "termsAcceptanceForRegister": "He leído y acepto la Política de Privacidad y los Términos de Servicio.",
+  "notRegistered": "¿No tienes una cuenta?",
+  "optional": "Opcional",
+  "accountNotFound": "Cuenta no encontrada. Por favor, regístrate primero.",
+  "themeDark": "Oscuro",
+  "themeLight": "Claro",
+  "themeSystem": "Sistema",
+  "themeUpdated": "Tema actualizado",
+  "deleteAccountWarning": "Esta acción no se puede deshacer",
+  "noCreditsTitle": "No Credits",
+  "noCreditsMessage": "You do not have credits to solve questions. Please purchase credits from the market.",
+  "goToMarket": "Go to Market"
+}
+
+
