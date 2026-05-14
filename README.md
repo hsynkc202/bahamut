@@ -1,16 +1,19 @@
-# bahamut
+Bahamut, karmaşık STEM (Bilim, Teknoloji, Mühendislik, Matematik) sorularını çözmek için tasarlanmış, yüksek ölçeklenebilirliğe sahip bir mobil platformdur.
 
-A new Flutter project.
+🧠 Mimari Yaklaşım (Neuro-Symbolic AI)
+Bahamut, sadece bir yapay zeka istemcisi değildir. Halüsinasyonları önlemek için hibrit bir doğrulama sistemi kullanır:
 
-## Getting Started
+Asenkron Kuyruk Yönetimi: İstekler doğrudan API'ye gitmez; Supabase Edge Functions üzerinden bir Queue yapısına yazılır.
 
-This project is a starting point for a Flutter application.
+Worker-Consumer Yapısı: Arka planda çalışan Deno tabanlı worker'lar, kuyruğu eriterek LLM (Gemini/DeepSeek) yanıtlarını alır.
 
-A few resources to get you started if this is your first Flutter project:
+Deterministik Doğrulama: Elde edilen matematiksel sonuçlar, sembolik matematik motorları ile doğrulanarak güvenilirlik skoru oluşturulur.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🛠️ Teknik Yığın (Tech Stack)
+Frontend: Flutter
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Backend: Supabase (Edge Functions, Deno)
+
+AI/ML: Google Gemini 
+
+Veri Tabanı & Kuyruk: PostgreSQL, PGMQ, Redis (Rate Limiting)
